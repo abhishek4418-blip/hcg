@@ -1,0 +1,8 @@
+node_modules/
+.sites-runtime/
+*.log
+backups/
+.openai/
+.env
+.env.*
+!.env.example

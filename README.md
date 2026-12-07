@@ -78,4 +78,3 @@ Font Be Vietnam Pro dùng Google Fonts khi có mạng, và Segoe UI/sans-serif d
 Kết nối API với bộ suy diễn tiến/lùi, lưu database và bổ sung giải thích nguyên nhân dựa trên luật. Trước khi kinh doanh thực tế cần hoàn thiện các phần này, xác thực người dùng nếu cần đồng bộ, kiểm thử tri thức và vận hành dịch vụ.
 
 Repo lưu mã nguồn và bản HTML độc lập. Ứng dụng chạy cục bộ theo hướng dẫn trên; chưa triển khai website online hoặc kết nối backend.
-

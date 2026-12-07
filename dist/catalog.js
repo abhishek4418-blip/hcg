@@ -1,0 +1,157 @@
+// Nội dung độc lập với thuật toán suy diễn; không chứa người dùng hay lịch sử giả.
+export const groups = [
+ {id:'display',name:'Màn hình & hiển thị',desc:'Màn hình đen, nhấp nháy, sai màu',icon:'monitor',tone:'purple',guide:'screen',questions:['A','B','C','E','DS1','DS2','DS3','DS4','DS5','DS6']},
+ {id:'power',name:'Nguồn & khởi động',desc:'Không lên nguồn, đèn nháy, tự tắt',icon:'power',tone:'orange',guide:'power-check',questions:['A','G','I','PW1','PW2','PW3','PW4','PW5','PW6','PW7']},
+ {id:'performance',name:'Nhiệt độ & hiệu năng',desc:'Máy nóng, giật chậm, quạt chạy nhiều',icon:'thermometer',tone:'rose',guide:'hot',questions:['H','G','I','PF1','PF2','PF3','PF4','PF5','PF6','PF7']},
+ {id:'network',name:'Wi-Fi & Internet',desc:'Mất mạng, sóng yếu, không có Internet',icon:'wifi',tone:'blue',guide:'wifi',questions:['J','K','NW1','NW2','NW3','NW4','NW5','NW6','NW7']},
+ {id:'battery',name:'Pin & sạc',desc:'Không nhận sạc, tụt pin, pin cần bảo dưỡng',icon:'battery',tone:'mint',guide:'charging',devices:['laptop'],questions:['PW6','BA1','BA2','BA3','BA4','BA5','BA6','BA7','BA8']},
+ {id:'audio',name:'Âm thanh & micro',desc:'Mất tiếng, sai đầu ra, micro không thu',icon:'volume',tone:'peach',guide:'no-sound',questions:['AU1','AU2','AU3','AU4','AU5','AU6','AU7','AU8']},
+ {id:'keyboard',name:'Bàn phím & chuột',desc:'Liệt phím, sai ký tự, touchpad không nhận',icon:'keyboard',tone:'blue',guide:'keyboard-care',questions:['KB1','KB2','KB3','KB4','KB5','KB6','KB7','KB8']},
+ {id:'bluetooth',name:'Bluetooth & phụ kiện',desc:'Không ghép nối, kết nối chập chờn',icon:'bluetooth',tone:'purple',guide:'bluetooth-pairing',questions:['BL1','BL2','BL3','BL4','BL5','BL6','BL7']},
+ {id:'storage',name:'Ổ đĩa & dữ liệu',desc:'Đầy bộ nhớ, không nhận USB, lỗi đọc ghi',icon:'drive',tone:'orange',guide:'storage-space',questions:['ST1','ST2','ST3','ST4','ST5','ST6','ST7']},
+ {id:'startup',name:'Lỗi hệ điều hành',desc:'Kẹt logo, màn hình lỗi, yêu cầu khôi phục',icon:'code',tone:'rose',guide:'startup-recovery',questions:['SU1','SU2','SU3','SU4','SU5','SU6','SU7','PW7']},
+ {id:'camera',name:'Camera & cuộc gọi',desc:'Mất hình webcam, chọn sai camera',icon:'camera',tone:'mint',guide:'camera-check',questions:['CA1','CA2','CA3','CA4','CA5','CA6','CA7']},
+ {id:'printer',name:'Máy in & kết nối in',desc:'Không in được, ngoại tuyến, kẹt hàng đợi',icon:'printer',tone:'blue',guide:'printer-offline',questions:['PR1','PR2','PR3','PR4','PR5','PR6','PR7']},
+];
+
+export const sources = {
+ network:{name:'Microsoft · Wi-Fi trong Windows',url:'https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows'},
+ audio:{name:'Microsoft · Âm thanh trong Windows',url:'https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows'},
+ bluetooth:{name:'Microsoft · Kết nối Bluetooth',url:'https://support.microsoft.com/en-gb/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows'},
+ keyboard:{name:'Microsoft · Bàn phím và chuột',url:'https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows'},
+ performance:{name:'Microsoft · Hiệu năng máy tính',url:'https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows'},
+ storage:{name:'Microsoft · Dung lượng lưu trữ',url:'https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows'},
+ startup:{name:'Microsoft · Các lựa chọn khôi phục',url:'https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows'},
+ camera:{name:'Microsoft · Camera trong Windows',url:'https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows'},
+ printer:{name:'Microsoft · Máy in ngoại tuyến',url:'https://support.microsoft.com/en-us/windows/hardware/printer/troubleshooting-offline-printer-problems-in-windows'},
+ battery:{name:'Apple · Pin Mac không sạc',url:'https://support.apple.com/en-euro/guide/mac-help/mh29198/27/mac/27'},
+ display:{name:'Apple · Màn hình Mac bị tối',url:'https://support.apple.com/en-euro/guide/mac-help/mchlp1025/27/mac/27'},
+ batteryCare:{name:'Microsoft · Chăm sóc pin trong Windows',url:'https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows'},
+ power:{name:'Apple · Máy Mac không lên nguồn',url:'https://support.apple.com/en-us/102623'},
+};
+const articleRows = [
+ ['hot','performance','CHĂM SÓC THIẾT BỊ','Máy nóng bất thường? Bắt đầu từ những điều nhỏ.','Kiểm tra nơi đặt máy, ứng dụng đang chạy và dấu hiệu cần ghi lại.','thermometer','peach','Mọi hệ điều hành','Cơ bản',[
+  ['Nhìn lại nơi đặt máy','Đặt máy trên mặt phẳng cứng, để thoáng các khe gió. Tránh dùng trên gối hoặc chăn.'],
+  ['Ghi nhận lúc máy nóng','Máy nóng khi mở ứng dụng nào? Ghi lại tác vụ, tiếng quạt và thời điểm thay vì chỉ mô tả “rất nóng”.'],
+  ['Đối chiếu mức dùng tài nguyên','Xem ứng dụng nào đang dùng nhiều CPU hoặc RAM. Lưu công việc trước khi đóng ứng dụng không cần thiết.'],
+  ['Nhận biết lúc cần hỗ trợ','Có mùi khét hoặc pin phồng thì dừng sử dụng và nhờ kiểm tra. Đừng tự ép vỏ máy hoặc tháo pin.'],
+ ]],
+ ['screen','display','TỰ KIỂM TRA','Màn hình đen chưa chắc máy đã hỏng.','Phân biệt nguồn điện, độ sáng và đường hiển thị.','monitor','lavender','Mọi hệ điều hành','Cơ bản',[
+  ['Quan sát đèn báo','Ghi lại máy có đèn, tiếng quạt hoặc âm thanh khởi động không.'],
+  ['Kiểm tra độ sáng','Xem mức sáng và trạng thái ngủ của máy. Với màn hình rời, kiểm tra nguồn riêng của màn hình.'],
+  ['Đối chiếu màn hình ngoài','Nếu có màn hình ngoài, ghi nhận nó có hiển thị không; chưa cần kết luận linh kiện bị hỏng.'],
+  ['Ghi đúng tình trạng','Màn hình đen hoàn toàn, có con trỏ hay báo No signal là những thông tin khác nhau.'],
+ ]],
+ ['wifi','network','KẾT NỐI MỖI NGÀY','Wi-Fi có sóng nhưng không vào được mạng.','Phân biệt vấn đề của máy với kết nối Internet chung.','wifi','sky','Windows','Cơ bản',[
+  ['Kiểm tra trạng thái mạng','Đọc đúng trạng thái Wi-Fi, chế độ máy bay và thông báo Internet.'],
+  ['Thử trên thiết bị khác','Đối chiếu với điện thoại đang dùng cùng mạng, không dùng dữ liệu di động.'],
+  ['So sánh vị trí','Ghi lại kết nối ở gần router và ở nơi thường làm việc.'],
+  ['Lưu thông tin hữu ích','Ghi tên mạng và thời điểm mất kết nối; không ghi mật khẩu vào hồ sơ.'],
+ ]],
+ ['charging','battery','PIN & NĂNG LƯỢNG','Cắm sạc rồi mà pin vẫn đứng yên?','Đối chiếu bộ sạc, trạng thái pin và giới hạn sạc.','battery','sage','macOS / tham khảo hãng','Cơ bản',[
+  ['Kiểm tra bộ sạc','Đối chiếu công suất và chuẩn sạc theo hướng dẫn máy. Cùng đầu cắm chưa chắc cùng khả năng cấp điện.'],
+  ['Xem giới hạn sạc','Kiểm tra tính năng tối ưu hoặc giới hạn sạc trước khi coi việc dừng sạc là lỗi.'],
+  ['Ghi lại thông báo','Lưu mức pin, thông báo sạc và tình trạng pin được hệ điều hành hiển thị.'],
+  ['Nhờ kiểm tra khi cần','Dây sạc hỏng hoặc pin phồng cần được kiểm tra trực tiếp; không tiếp tục thử nhiều lần.'],
+ ]],
+ ['battery-life','battery','THÓI QUEN SỬ DỤNG','Pin hết nhanh: ghi lại điều gì trước?','Theo dõi mức pin trong cùng điều kiện sử dụng.','battery','sage','Mọi hệ điều hành','Cơ bản',[
+  ['Chọn một khoảng sử dụng','Ghi mức pin lúc bắt đầu và kết thúc, cùng độ sáng màn hình.'],
+  ['Ghi rõ công việc','Họp trực tuyến, dựng video và đọc văn bản tạo tải khác nhau. So sánh các phiên có tác vụ tương tự.'],
+  ['Xem báo cáo có sẵn','Nếu hệ điều hành có báo cáo sức khỏe pin hoặc dùng năng lượng, lưu lại tên ứng dụng nổi bật.'],
+  ['Giữ hồ sơ theo thời gian','Không kết luận từ một lần tụt pin. Ghi nhận thêm vài phiên sử dụng và thông báo của máy.'],
+ ]],
+ ['no-sound','audio','ÂM THANH RÕ RÀNG','Máy mất tiếng: kiểm tra đầu ra trước.','Loa, tai nghe và màn hình HDMI có thể là các đầu phát khác nhau.','volume','sand','Windows','Cơ bản',[
+  ['Kiểm tra âm lượng','Xem cả mức âm lượng hệ thống và trong ứng dụng đang phát.'],
+  ['Chọn đúng thiết bị','Kiểm tra tên đầu ra đang dùng: loa máy, tai nghe hay màn hình ngoài.'],
+  ['Thử cùng một nội dung','So sánh cùng đoạn âm thanh trên loa và tai nghe nếu có.'],
+  ['Ghi phạm vi lỗi','Lỗi ở mọi ứng dụng hay chỉ một ứng dụng giúp lần kiểm tra tiếp theo rõ hơn.'],
+ ]],
+ ['microphone','audio','HỌP TRỰC TUYẾN','Micro không thu tiếng trong cuộc họp.','Phân biệt quyền truy cập với lựa chọn thiết bị thu.','volume','sand','Windows','Cơ bản',[
+  ['Kiểm tra mute','Xem trạng thái tắt tiếng trên tai nghe và trong ứng dụng họp.'],
+  ['Chọn micro đúng','Đối chiếu tên đầu vào âm thanh với micro bạn muốn dùng.'],
+  ['Kiểm tra quyền','Xem quyền micro của ứng dụng; trình duyệt còn có quyền riêng cho trang web.'],
+  ['So sánh công cụ khác','Thử công cụ ghi âm sẵn có rồi ghi lại ứng dụng nào có tiếng, ứng dụng nào không.'],
+ ]],
+ ['keyboard-care','keyboard','GÕ PHÍM THOẢI MÁI','Phím không nhận hay bố cục chưa đúng?','Tách dấu hiệu gõ sai ký tự với phím không phản hồi.','keyboard','sky','Windows','Cơ bản',[
+  ['Ghi lại phím gặp lỗi','Thử trong một trình soạn thảo đơn giản, không nhập mật khẩu.'],
+  ['Kiểm tra ngôn ngữ','Xem bộ gõ và bố cục bàn phím đang chọn có đúng với nhu cầu không.'],
+  ['Đối chiếu bàn phím ngoài','Nếu có bàn phím rời, thử cùng thao tác để ghi nhận sự khác biệt.'],
+  ['Quan sát phụ kiện','Với bàn phím không dây, kiểm tra nguồn và pin theo hướng dẫn của thiết bị.'],
+ ]],
+ ['touchpad','keyboard','ĐIỀU KHIỂN THIẾT BỊ','Touchpad im lặng, chuột ngoài vẫn chạy.','Ghi nhận công tắc touchpad và phạm vi lỗi.','laptop','lavender','Laptop','Cơ bản',[
+  ['Kiểm tra công tắc','Xem cài đặt touchpad và phím chức năng của đúng mẫu máy.'],
+  ['Thử nhiều cửa sổ','Ghi lại touchpad không hoạt động ở mọi nơi hay chỉ trong một ứng dụng.'],
+  ['Đối chiếu chuột rời','Nếu chuột ngoài điều khiển được, dùng nó để lưu công việc và ghi lại thông tin máy.'],
+  ['Không tháo vỏ để thử','Nếu tình trạng kéo dài, mang thông tin quan sát được tới người hỗ trợ.'],
+ ]],
+ ['bluetooth-pairing','bluetooth','PHỤ KIỆN KHÔNG DÂY','Ghép nối Bluetooth đúng từ bước đầu.','Nguồn phụ kiện, chế độ ghép nối và kết nối đang có.','bluetooth','lavender','Windows','Cơ bản',[
+  ['Xem công tắc Bluetooth','Kiểm tra Bluetooth của máy đã bật và phụ kiện có đủ pin.'],
+  ['Vào chế độ ghép nối','Làm theo hướng dẫn đúng mẫu tai nghe, chuột hoặc bàn phím.'],
+  ['Kiểm tra kết nối cũ','Phụ kiện có thể vẫn đang nối với điện thoại hoặc máy khác.'],
+  ['Thử trong phạm vi gần','Đặt phụ kiện gần máy, ghi lại kết quả và thông báo nếu vẫn không ghép được.'],
+ ]],
+ ['bluetooth-drop','bluetooth','KẾT NỐI ỔN ĐỊNH','Phụ kiện Bluetooth thường xuyên ngắt.','Ghi lại pin, khoảng cách và thời điểm mất kết nối.','bluetooth','lavender','Windows','Cơ bản',[
+  ['Ghi thời điểm ngắt','Sự cố xảy ra sau khi máy ngủ hay ngay trong lúc sử dụng?'],
+  ['Kiểm tra pin','Quan sát đèn báo hoặc mức pin hiển thị, không dựa vào thời gian đã sạc.'],
+  ['Đối chiếu khoảng cách','So sánh trong phạm vi gần, ít vật cản.'],
+  ['Thử từng phụ kiện','Ghi rõ chỉ một phụ kiện gặp lỗi hay nhiều thiết bị cùng mất kết nối.'],
+ ]],
+ ['storage-space','storage','SẮP XẾP DỮ LIỆU','Ổ hệ thống gần đầy: dọn có chọn lọc.','Bắt đầu bằng việc xem dung lượng và hiểu tệp sẽ xóa.','drive','peach','Windows','Cơ bản',[
+  ['Xem dung lượng','Mở phần lưu trữ để biết ổ nào đang thiếu chỗ và nhóm dữ liệu chiếm nhiều nhất.'],
+  ['Xem đề xuất dọn dẹp','Đọc từng mục và danh sách tệp trước khi chọn xóa.'],
+  ['Giữ bản sao cần thiết','Tệp cá nhân quan trọng cần có bản sao được kiểm tra trước khi di chuyển hoặc xóa.'],
+  ['Kiểm tra lại sau đó','Ghi mức dung lượng trống mới và xem thao tác lưu tệp còn báo lỗi không.'],
+ ]],
+ ['usb-drive','storage','THIẾT BỊ LƯU TRỮ','Cắm USB nhưng không thấy ổ đĩa.','Ghi nhận cổng, cáp và khả năng hoạt động trên máy khác.','drive','peach','Mọi hệ điều hành','Cơ bản',[
+  ['Ghi lại biểu hiện','Có đèn, âm báo kết nối hay thông báo yêu cầu định dạng không?'],
+  ['Đối chiếu kết nối','Nếu thiết bị không hư hỏng vật lý, so sánh ở cổng khác hoặc máy tin cậy khác.'],
+  ['Giữ dữ liệu trước','Nếu ổ chứa tệp cần giữ, không định dạng chỉ để làm ổ xuất hiện.'],
+  ['Lưu nguyên văn lỗi','Thông báo đọc ghi và tình trạng cổng là dữ kiện hữu ích khi nhờ hỗ trợ.'],
+ ]],
+ ['startup-recovery','startup','KHỞI ĐỘNG & KHÔI PHỤC','Máy kẹt logo: chuẩn bị thông tin trước.','Biết máy dừng ở đâu trước khi chọn cách khôi phục.','code','rose','Windows','Cần thận trọng',[
+  ['Xác định màn hình cuối','Ghi logo, mã lỗi và máy đã tới màn hình đăng nhập hay chưa.'],
+  ['Ghi thay đổi gần đây','Cập nhật, phụ kiện mới hoặc lần mất điện là thông tin cần lưu.'],
+  ['Kiểm tra bản sao','Xác nhận dữ liệu quan trọng đang có bản sao ở đâu.'],
+  ['Chọn cách xử lý phù hợp','Đọc tài liệu khôi phục chính thức hoặc nhờ hỗ trợ; không đặt lại máy khi chưa hiểu dữ liệu nào sẽ bị ảnh hưởng.'],
+ ]],
+ ['power-check','power','NGUỒN ĐIỆN THIẾT BỊ','Máy không lên nguồn: quan sát đúng dấu hiệu.','Tách dấu hiệu không có nguồn với không có hình ảnh.','power','peach','Mọi hệ điều hành','Cơ bản',[
+  ['Quan sát nguồn','Đèn nguồn, quạt và đèn sạc có phản hồi không? Ghi chúng riêng với màn hình.'],
+  ['Xem trạng thái bộ sạc','Quan sát dây và đầu cắm; không dùng nếu đã hư hỏng.'],
+  ['Đối chiếu chuẩn sạc','Tra hướng dẫn mẫu máy trước khi thử một bộ sạc khác.'],
+  ['Lưu mã đèn hoặc tiếng bíp','Mỗi hãng có cách báo khác nhau. Ghi số lần nháy và mã máy để người hỗ trợ tra đúng.'],
+ ]],
+ ['camera-check','camera','CUỘC GỌI TRỌN VẸN','Camera không lên hình trong cuộc họp.','Kiểm tra nắp che, quyền ứng dụng và camera được chọn.','camera','sage','Windows','Cơ bản',[
+  ['Nhìn nắp che','Kiểm tra công tắc riêng tư và nắp vật lý trước.'],
+  ['Chọn đúng camera','Đối chiếu tên webcam trong cài đặt cuộc họp.'],
+  ['Xem quyền ứng dụng','Kiểm tra quyền truy cập của ứng dụng hoặc trang web đang dùng.'],
+  ['Thử ứng dụng khác','Ghi nhận camera có hình trong ứng dụng Camera hay không và ứng dụng nào đang dùng nó.'],
+ ]],
+ ['printer-offline','printer','IN ẤN THUẬN TIỆN','Máy in ngoại tuyến, bắt đầu kiểm tra từ đâu?','Chọn đúng máy in và kiểm tra kết nối hai thiết bị.','printer','sky','Windows','Cơ bản',[
+  ['Xem tên máy in','Kiểm tra máy in được chọn trong hộp thoại in.'],
+  ['Quan sát máy in','Ghi đèn báo, thông báo giấy và trạng thái kết nối.'],
+  ['Đối chiếu mạng','Máy in Wi-Fi và máy tính cần truy cập được nhau qua cấu hình mạng phù hợp.'],
+  ['Xem hàng đợi','Ghi lại lệnh đang lỗi trước khi xử lý, tránh gửi lặp quá nhiều bản in.'],
+ ]],
+ ['before-service','startup','CHUẨN BỊ HỖ TRỢ','Một hồ sơ rõ ràng trước khi mang máy đi sửa.','Những thông tin giúp cuộc trao đổi với kỹ thuật viên gọn hơn.','file','sand','Mọi hệ điều hành','Cơ bản',[
+  ['Mô tả việc đang làm','Ghi tác vụ và thời điểm xảy ra sự cố thay vì chỉ ghi “máy hỏng”.'],
+  ['Lưu mã lỗi','Ghi đúng thông báo, đèn báo hoặc tiếng bíp nếu có.'],
+  ['Liệt kê điều đã thử','Mỗi phép thử nên có một kết quả rõ: có thay đổi, không thay đổi hoặc chưa rõ.'],
+  ['Giữ riêng thông tin bí mật','Không đưa mật khẩu, khóa khôi phục hoặc tệp riêng tư vào mô tả gửi hỗ trợ.'],
+ ]],
+];
+export const articles=articleRows.map(([id,group,tag,title,desc,icon,tone,platform,level,steps])=>({id,group,tag,title,desc,icon,tone,platform,level,steps,time:`${Math.max(2,Math.ceil(steps.map(s=>s.join(' ')).join(' ').split(/\s+/).length/130))} phút đọc`,source:id==='battery-life'?sources.batteryCare:sources[group],reviewed:'2026-12-04'}));
+
+export const faqs=[
+ ['Tôi không biết câu trả lời thì sao?','Chọn “Chưa rõ”. Thông tin chưa quan sát được sẽ được giữ riêng với câu trả lời “Không”.'],
+ ['SuyLuận có tự quét máy không?','Không. Bạn cung cấp thông tin quan sát được; ứng dụng không tự đọc tệp hay quét phần cứng.'],
+ ['Tôi có thể kiểm tra máy tính để bàn không?','Có. Chọn loại máy ở bước đầu. Các dấu hiệu chỉ dành cho laptop sẽ được ẩn.'],
+ ['Máy gặp nhiều vấn đề cùng lúc thì chọn gì?','Bắt đầu với vấn đề ảnh hưởng nhiều nhất. Sau đó tạo thêm hồ sơ cho nhóm sự cố khác.'],
+ ['Hồ sơ có tự kết luận linh kiện hỏng không?','Hiện hồ sơ ghi lại dấu hiệu bạn cung cấp. Chưa có kết luận tự động; kiểm tra trực tiếp vẫn cần khi nghi ngờ phần cứng.'],
+ ['Tôi xem lại thông tin ở đâu?','Mở Lịch sử kiểm tra, tìm theo tên thiết bị hoặc lọc nhóm sự cố.'],
+ ['Tôi có thể tải hồ sơ không?','Mở hồ sơ và chọn Tải hồ sơ. Tệp văn bản chứa dấu hiệu và ghi chú bạn đã nhập.'],
+ ['Dữ liệu có chuyển sang điện thoại khác không?','Hiện dữ liệu nằm trong trình duyệt đang dùng và chưa đồng bộ sang thiết bị khác.'],
+ ['Làm sao giữ một bản sao dữ liệu?','Vào Cài đặt và chọn Xuất dữ liệu của tôi để lưu JSON. Chức năng này xuất dữ liệu, chưa hỗ trợ nhập lại.'],
+ ['Tôi lỡ ẩn hồ sơ thì sao?','Trong Lịch sử, chọn Hồ sơ đã ẩn rồi dùng nút Khôi phục ở hồ sơ tương ứng.'],
+ ['Bài hướng dẫn dùng cho hệ điều hành nào?','Mỗi bài có nhãn nền tảng. Với cách bố trí cài đặt khác, đối chiếu tài liệu chính thức được dẫn cuối bài.'],
+ ['Tôi có cần nhập mật khẩu vào ghi chú không?','Không. Chỉ nhập triệu chứng và những điều đã thử; giữ mật khẩu và khóa khôi phục cho riêng bạn.'],
+];
