@@ -1,0 +1,2916 @@
+{
+  "version": 1,
+  "propositions": [
+    {
+      "id": "A",
+      "title": "Máy có nguồn điện",
+      "description": "Đèn nguồn sáng hoặc có dấu hiệu nhận điện.",
+      "group": "power",
+      "icon": "power"
+    },
+    {
+      "id": "B",
+      "title": "Màn hình không hiển thị",
+      "description": "Không thấy hình ảnh trên màn hình đang dùng sau khi bật máy.",
+      "group": "display",
+      "icon": "monitor"
+    },
+    {
+      "id": "C",
+      "title": "Màn hình ngoài hiển thị bình thường",
+      "description": "Có hình ảnh khi kết nối với một màn hình khác.",
+      "group": "display",
+      "icon": "external"
+    },
+    {
+      "id": "E",
+      "title": "Hình ảnh thay đổi khi gập mở màn hình",
+      "description": "Màn hình chớp, mất hình hoặc có hình ở một góc mở.",
+      "group": "display",
+      "icon": "laptop"
+    },
+    {
+      "id": "G",
+      "title": "Quạt tản nhiệt hoạt động",
+      "description": "Nghe tiếng quạt hoặc cảm nhận luồng gió từ máy.",
+      "group": "power",
+      "icon": "fan"
+    },
+    {
+      "id": "H",
+      "title": "Máy nóng bất thường",
+      "description": "Vỏ máy nóng nhiều ngay cả khi chỉ dùng tác vụ nhẹ.",
+      "group": "performance",
+      "icon": "thermometer"
+    },
+    {
+      "id": "I",
+      "title": "Máy tự tắt trong khi sử dụng",
+      "description": "Máy tắt đột ngột, không qua bước tắt hệ điều hành.",
+      "group": "performance",
+      "icon": "off"
+    },
+    {
+      "id": "J",
+      "title": "Không thể kết nối Wi-Fi",
+      "description": "Không tìm thấy mạng hoặc kết nối mạng không thành công.",
+      "group": "network",
+      "icon": "wifi"
+    },
+    {
+      "id": "K",
+      "title": "Thiết bị khác vẫn truy cập mạng được",
+      "description": "Điện thoại hoặc máy khác dùng cùng mạng bình thường.",
+      "group": "network",
+      "icon": "network"
+    },
+    {
+      "id": "DS1",
+      "title": "Độ sáng đang ở mức rất thấp",
+      "description": "Kiểm tra thanh độ sáng trong cài đặt hoặc phím chức năng.",
+      "group": "display",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "DS2",
+      "title": "Cáp màn hình rời bị lỏng",
+      "description": "Quan sát đầu cắm ở cả màn hình và máy tính, không tự tháo vỏ máy.",
+      "group": "display",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "DS3",
+      "title": "Màn hình rời báo No signal",
+      "description": "Ghi lại đúng thông báo hiển thị trên màn hình rời.",
+      "group": "display",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "DS4",
+      "title": "Hình ảnh lỗi chỉ trong một ứng dụng",
+      "description": "Các ứng dụng khác và màn hình desktop vẫn hiển thị bình thường.",
+      "group": "display",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "DS5",
+      "title": "Desktop hiển thị bình thường",
+      "description": "Lỗi không xuất hiện trên màn hình làm việc của hệ điều hành.",
+      "group": "display",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "DS6",
+      "title": "Lỗi hình ảnh xuất hiện sau cập nhật",
+      "description": "Ghi lại thời điểm cập nhật hệ điều hành hoặc trình điều khiển.",
+      "group": "display",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PW1",
+      "title": "Ổ điện cấp nguồn cho thiết bị khác bình thường",
+      "description": "Chỉ ghi nhận với thiết bị đã hoạt động an toàn trên ổ điện đó.",
+      "group": "power",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PW2",
+      "title": "Đèn trên bộ sạc không sáng",
+      "description": "Chỉ quan sát nếu bộ sạc của bạn có đèn báo trạng thái.",
+      "group": "power",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PW3",
+      "title": "Dây hoặc đầu sạc có dấu hiệu hư hỏng",
+      "description": "Có nứt, đứt, cháy sém hoặc biến dạng; dừng sử dụng bộ sạc đó.",
+      "group": "power",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PW4",
+      "title": "Máy hoàn toàn không có đèn báo",
+      "description": "Sau khi nhấn nút nguồn không thấy bất kỳ đèn nào trên máy.",
+      "group": "power",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PW5",
+      "title": "Máy lên nguồn khi dùng bộ sạc tương thích khác",
+      "description": "Chỉ ghi nhận nếu đã có phép thử với bộ sạc đúng chuẩn thiết bị.",
+      "group": "power",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PW6",
+      "title": "Máy chỉ hoạt động khi cắm sạc",
+      "description": "Rút nguồn sạc trong sử dụng bình thường thì máy tắt hoặc không bật được.",
+      "group": "power",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "PW7",
+      "title": "Có tiếng bíp hoặc đèn nháy theo chu kỳ",
+      "description": "Ghi lại số lần, màu đèn và mã máy để tra hướng dẫn hãng.",
+      "group": "power",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PF1",
+      "title": "CPU sử dụng cao kéo dài",
+      "description": "Quan sát Task Manager hoặc Activity Monitor khi máy đang chậm.",
+      "group": "performance",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PF2",
+      "title": "Bộ nhớ gần đầy trong lúc máy chậm",
+      "description": "Ghi lại mức RAM sử dụng và ứng dụng đang mở.",
+      "group": "performance",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PF3",
+      "title": "Nhiều ứng dụng tự chạy khi đăng nhập",
+      "description": "Xem danh sách ứng dụng khởi động, chưa cần tắt ngay.",
+      "group": "performance",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PF4",
+      "title": "Khe thông gió đang bị che",
+      "description": "Máy đặt trên chăn, nệm hoặc bề mặt che khe hút và thoát gió.",
+      "group": "performance",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PF5",
+      "title": "Máy chậm ngay cả với tác vụ nhẹ",
+      "description": "Ghi rõ tác vụ: mở thư mục, gõ văn bản hay chuyển cửa sổ.",
+      "group": "performance",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PF6",
+      "title": "Một ứng dụng chiếm phần lớn tài nguyên",
+      "description": "Tên ứng dụng và mức sử dụng nổi bật trong trình quản lý tác vụ.",
+      "group": "performance",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PF7",
+      "title": "Hiệu năng cải thiện sau khi đóng bớt ứng dụng",
+      "description": "Lưu công việc trước khi đóng ứng dụng và ghi nhận sự thay đổi.",
+      "group": "performance",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "NW1",
+      "title": "Wi-Fi của máy đang tắt",
+      "description": "Kiểm tra công tắc hoặc mục Wi-Fi trong cài đặt mạng.",
+      "group": "network",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "NW2",
+      "title": "Chế độ máy bay đang bật",
+      "description": "Kiểm tra biểu tượng và trạng thái chế độ máy bay của hệ điều hành.",
+      "group": "network",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "NW3",
+      "title": "Các thiết bị cùng mạng đều mất Internet",
+      "description": "Đối chiếu trên điện thoại hoặc thiết bị khác cùng mạng.",
+      "group": "network",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "NW4",
+      "title": "Máy vẫn kết nối được một mạng khác",
+      "description": "Ghi nhận khi chuyển sang mạng tin cậy khác đã biết mật khẩu.",
+      "group": "network",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "NW5",
+      "title": "Wi-Fi hiển thị vạch sóng rất yếu",
+      "description": "Quan sát tại vị trí thường ngồi và khi ở gần router hơn.",
+      "group": "network",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "NW6",
+      "title": "Kết nối tốt hơn khi ở gần router",
+      "description": "So sánh cùng một tác vụ tại hai vị trí.",
+      "group": "network",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "NW7",
+      "title": "Máy kết nối Wi-Fi nhưng báo không có Internet",
+      "description": "Ghi lại biểu tượng mạng và nguyên văn thông báo.",
+      "group": "network",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "BA1",
+      "title": "Đã cắm sạc nhưng phần trăm pin không tăng",
+      "description": "Ghi lại mức pin trước và sau một khoảng sử dụng phù hợp.",
+      "group": "battery",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "BA2",
+      "title": "Đang dùng bộ sạc đúng thông số của máy",
+      "description": "Đối chiếu hướng dẫn hãng; không đoán thông số từ hình dáng đầu cắm.",
+      "group": "battery",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "BA3",
+      "title": "Pin dừng sạc tại ngưỡng giới hạn đã cấu hình",
+      "description": "Cài đặt của hãng có bật giới hạn hoặc tối ưu sạc.",
+      "group": "battery",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "BA4",
+      "title": "Pin tụt nhanh với tác vụ nhẹ",
+      "description": "So sánh trong điều kiện độ sáng và ứng dụng tương tự trước đây.",
+      "group": "battery",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "BA5",
+      "title": "Hệ điều hành báo cần bảo dưỡng pin",
+      "description": "Ghi lại thông báo sức khỏe pin trong công cụ của hệ điều hành hoặc hãng.",
+      "group": "battery",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "BA6",
+      "title": "Thân máy hoặc khu vực pin bị phồng",
+      "description": "Dừng sạc và sử dụng; không ấn ép hoặc tự tháo pin.",
+      "group": "battery",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "BA7",
+      "title": "Pin vẫn sạc khi dùng bộ sạc tương thích khác",
+      "description": "Chỉ ghi nhận nếu đã thử với thiết bị đúng chuẩn.",
+      "group": "battery",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "BA8",
+      "title": "Có ứng dụng dùng nhiều năng lượng nền",
+      "description": "Quan sát báo cáo sử dụng pin của hệ điều hành.",
+      "group": "battery",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "AU1",
+      "title": "Không nghe được âm thanh",
+      "description": "Ghi rõ loa trong, tai nghe dây hay tai nghe Bluetooth đang dùng.",
+      "group": "audio",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "AU2",
+      "title": "Âm lượng hệ thống đang tắt hoặc bằng không",
+      "description": "Kiểm tra nút mute và thanh âm lượng chung.",
+      "group": "audio",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "AU3",
+      "title": "Thiết bị phát âm thanh đang chọn không đúng",
+      "description": "Ví dụ âm thanh đang chuyển sang màn hình HDMI thay vì loa.",
+      "group": "audio",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "AU4",
+      "title": "Tai nghe có tiếng nhưng loa trong không có",
+      "description": "So sánh cùng một nội dung với hai thiết bị phát.",
+      "group": "audio",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "AU5",
+      "title": "Lỗi âm thanh chỉ xảy ra trong một ứng dụng",
+      "description": "Các ứng dụng khác vẫn phát tiếng bình thường.",
+      "group": "audio",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "AU6",
+      "title": "Micro không thu được tiếng",
+      "description": "Kiểm tra bằng công cụ thử micro của hệ điều hành hoặc ứng dụng.",
+      "group": "audio",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "AU7",
+      "title": "Ứng dụng chưa được cấp quyền micro",
+      "description": "Xem quyền truy cập micro của đúng ứng dụng đang dùng.",
+      "group": "audio",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "AU8",
+      "title": "Micro vẫn hoạt động trong ứng dụng khác",
+      "description": "So sánh bản ghi hoặc chỉ báo âm thanh ở một ứng dụng khác.",
+      "group": "audio",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "KB1",
+      "title": "Một số phím không nhận thao tác",
+      "description": "Ghi lại phím nào và có lặp lại ở nhiều ứng dụng không.",
+      "group": "keyboard",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "KB2",
+      "title": "Bàn phím ngoài hoạt động bình thường",
+      "description": "So sánh thao tác tương tự với bàn phím rời.",
+      "group": "keyboard",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "KB3",
+      "title": "Ký tự gõ ra khác ký hiệu trên phím",
+      "description": "Ghi nhận ngôn ngữ và bố cục bàn phím đang chọn.",
+      "group": "keyboard",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "KB4",
+      "title": "Bố cục bàn phím đang chọn khác mong muốn",
+      "description": "Ví dụ bố cục ngôn ngữ hoặc bộ gõ chưa đúng.",
+      "group": "keyboard",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "KB5",
+      "title": "Touchpad không phản hồi",
+      "description": "Thử trong nhiều cửa sổ; không thay đổi cài đặt khi chưa ghi nhận.",
+      "group": "keyboard",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "KB6",
+      "title": "Touchpad đang bị tắt trong cài đặt",
+      "description": "Kiểm tra công tắc touchpad hoặc phím chức năng tương ứng.",
+      "group": "keyboard",
+      "devices": [
+        "laptop"
+      ]
+    },
+    {
+      "id": "KB7",
+      "title": "Chuột USB vẫn điều khiển bình thường",
+      "description": "Chuột ngoài hoạt động trong cùng phiên sử dụng.",
+      "group": "keyboard",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "KB8",
+      "title": "Chuột hoặc bàn phím không dây có pin yếu",
+      "description": "Quan sát đèn báo pin hoặc trạng thái pin được hệ điều hành hiển thị.",
+      "group": "keyboard",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "BL1",
+      "title": "Không ghép nối được thiết bị Bluetooth",
+      "description": "Ghi lại tên thiết bị và thông báo lúc ghép nối.",
+      "group": "bluetooth",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "BL2",
+      "title": "Bluetooth trên máy đang tắt",
+      "description": "Kiểm tra công tắc Bluetooth trong cài đặt.",
+      "group": "bluetooth",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "BL3",
+      "title": "Phụ kiện chưa vào chế độ ghép nối",
+      "description": "Đối chiếu tín hiệu đèn hoặc hướng dẫn của phụ kiện.",
+      "group": "bluetooth",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "BL4",
+      "title": "Phụ kiện đang kết nối với thiết bị khác",
+      "description": "Ví dụ tai nghe vẫn nối với điện thoại hoặc máy khác.",
+      "group": "bluetooth",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "BL5",
+      "title": "Phụ kiện vẫn ghép nối được với máy khác",
+      "description": "So sánh với một thiết bị tin cậy đã biết hoạt động bình thường.",
+      "group": "bluetooth",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "BL6",
+      "title": "Phụ kiện hết pin hoặc báo pin yếu",
+      "description": "Quan sát trạng thái hoặc đèn báo của phụ kiện.",
+      "group": "bluetooth",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "BL7",
+      "title": "Kết nối ổn định hơn khi đặt phụ kiện gần máy",
+      "description": "So sánh ở khoảng cách gần và tránh vật cản.",
+      "group": "bluetooth",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "ST1",
+      "title": "Ổ hệ thống báo gần hết dung lượng",
+      "description": "Xem dung lượng trống trong cài đặt lưu trữ.",
+      "group": "storage",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "ST2",
+      "title": "Không lưu được tệp vì thiếu dung lượng",
+      "description": "Ứng dụng báo rõ lý do không đủ không gian lưu trữ.",
+      "group": "storage",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "ST3",
+      "title": "Ổ USB không xuất hiện trong danh sách tệp",
+      "description": "Quan sát trong trình quản lý tệp sau khi cắm ổ.",
+      "group": "storage",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "ST4",
+      "title": "Ổ USB vẫn hoạt động trên máy khác",
+      "description": "Chỉ thử nếu thiết bị không có dấu hiệu hư hỏng vật lý.",
+      "group": "storage",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "ST5",
+      "title": "Ổ USB hoạt động ở cổng khác trên cùng máy",
+      "description": "So sánh bằng cùng ổ và cùng cáp nếu có thể.",
+      "group": "storage",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "ST6",
+      "title": "Ổ đĩa báo lỗi đọc hoặc ghi",
+      "description": "Ghi lại thông báo; ưu tiên bảo vệ dữ liệu đang có.",
+      "group": "storage",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "ST7",
+      "title": "Chưa có bản sao của dữ liệu quan trọng",
+      "description": "Xác nhận nơi đang lưu bản sao gần nhất, nếu có.",
+      "group": "storage",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "SU1",
+      "title": "Máy dừng ở logo khởi động",
+      "description": "Ghi nhận logo của hãng hay logo hệ điều hành.",
+      "group": "startup",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "SU2",
+      "title": "Hệ điều hành không vào được màn hình đăng nhập",
+      "description": "Máy có nguồn nhưng chưa đến được nơi đăng nhập.",
+      "group": "startup",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "SU3",
+      "title": "Máy báo mã dừng hoặc màn hình lỗi",
+      "description": "Ghi đúng mã lỗi, không chỉ màu nền màn hình.",
+      "group": "startup",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "SU4",
+      "title": "Sự cố bắt đầu sau khi cập nhật",
+      "description": "Ghi thời điểm và loại cập nhật nếu biết.",
+      "group": "startup",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "SU5",
+      "title": "Có thiết bị USB gắn vào khi bật máy",
+      "description": "Ghi lại các phụ kiện đang cắm trước khi thay đổi.",
+      "group": "startup",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "SU6",
+      "title": "Máy khởi động được sau khi tháo phụ kiện ngoài",
+      "description": "Chỉ tháo thiết bị ngoại vi khi máy đã tắt theo hướng dẫn phù hợp.",
+      "group": "startup",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "SU7",
+      "title": "Máy yêu cầu khóa khôi phục BitLocker",
+      "description": "Không gửi khóa khôi phục trong ghi chú hoặc chia sẻ cho người lạ.",
+      "group": "startup",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "CA1",
+      "title": "Ứng dụng không thấy camera",
+      "description": "Ghi lại tên ứng dụng và thông báo lỗi.",
+      "group": "camera",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "CA2",
+      "title": "Nắp che camera đang đóng",
+      "description": "Kiểm tra nắp che vật lý hoặc công tắc riêng tư của máy.",
+      "group": "camera",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "CA3",
+      "title": "Ứng dụng chưa được cấp quyền camera",
+      "description": "Kiểm tra quyền camera cho đúng ứng dụng hoặc trang web.",
+      "group": "camera",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "CA4",
+      "title": "Camera hoạt động trong ứng dụng khác",
+      "description": "Ví dụ xem được hình trong ứng dụng Camera nhưng không trong cuộc họp.",
+      "group": "camera",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "CA5",
+      "title": "Ứng dụng đang chọn sai camera",
+      "description": "Tên camera được chọn không phải thiết bị bạn muốn dùng.",
+      "group": "camera",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "CA6",
+      "title": "Camera rời hoạt động ở cổng USB khác",
+      "description": "So sánh cùng camera và cáp kết nối.",
+      "group": "camera",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "CA7",
+      "title": "Có ứng dụng khác đang sử dụng camera",
+      "description": "Ghi lại ứng dụng đang mở trước khi đóng chúng.",
+      "group": "camera",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PR1",
+      "title": "Lệnh in không ra bản giấy",
+      "description": "Ghi nhận thông báo và trạng thái trong hàng đợi in.",
+      "group": "printer",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PR2",
+      "title": "Máy in đang báo ngoại tuyến",
+      "description": "Trạng thái Offline xuất hiện trong cài đặt hoặc ứng dụng.",
+      "group": "printer",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PR3",
+      "title": "Máy tính và máy in đang dùng mạng khác nhau",
+      "description": "Đối chiếu tên mạng trên hai thiết bị nếu dùng máy in Wi-Fi.",
+      "group": "printer",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PR4",
+      "title": "Có lệnh in đang mắc trong hàng đợi",
+      "description": "Một tác vụ cũ chưa hoàn thành hoặc đang báo lỗi.",
+      "group": "printer",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PR5",
+      "title": "Máy in báo hết giấy hoặc kẹt giấy",
+      "description": "Làm theo hướng dẫn của chính máy in, không kéo giấy cưỡng ép.",
+      "group": "printer",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PR6",
+      "title": "Máy in hoạt động từ thiết bị khác",
+      "description": "So sánh với cùng máy in ở thời điểm gần nhau.",
+      "group": "printer",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    },
+    {
+      "id": "PR7",
+      "title": "Ứng dụng đang chọn sai máy in đích",
+      "description": "Kiểm tra tên máy in trong hộp thoại trước khi gửi lệnh.",
+      "group": "printer",
+      "devices": [
+        "laptop",
+        "desktop"
+      ]
+    }
+  ],
+  "conclusions": [
+    {
+      "id": "D",
+      "title": "Nghi ngờ lỗi ở cụm màn hình tích hợp",
+      "group": "display"
+    },
+    {
+      "id": "F",
+      "title": "Nghi ngờ lỗi cáp hoặc đầu nối màn hình",
+      "group": "display"
+    },
+    {
+      "id": "L",
+      "title": "Nghi ngờ hệ thống tản nhiệt gặp vấn đề",
+      "group": "performance"
+    },
+    {
+      "id": "M",
+      "title": "Nghi ngờ kết nối mạng trên thiết bị",
+      "group": "network"
+    },
+    {
+      "id": "Q_DS1",
+      "title": "Kiểm tra độ sáng màn hình",
+      "group": "display"
+    },
+    {
+      "id": "Q_DS2",
+      "title": "Kiểm tra cáp và nguồn tín hiệu màn hình rời",
+      "group": "display"
+    },
+    {
+      "id": "Q_DS3",
+      "title": "Kiểm tra thiết lập hiển thị trong ứng dụng",
+      "group": "display"
+    },
+    {
+      "id": "Q_DS4",
+      "title": "Kiểm tra cấu hình và trình điều khiển hình ảnh",
+      "group": "display"
+    },
+    {
+      "id": "Q_PW1",
+      "title": "Kiểm tra đường cấp điện và bộ sạc",
+      "group": "power"
+    },
+    {
+      "id": "Q_PW2",
+      "title": "Ngừng dùng bộ sạc có dấu hiệu hư hỏng",
+      "group": "power"
+    },
+    {
+      "id": "Q_PW3",
+      "title": "Đối chiếu pin với nguồn điện ngoài",
+      "group": "power"
+    },
+    {
+      "id": "Q_PW4",
+      "title": "Tra mã đèn hoặc tiếng bíp theo hãng",
+      "group": "power"
+    },
+    {
+      "id": "Q_PF1",
+      "title": "Kiểm tra tác vụ chiếm tài nguyên CPU",
+      "group": "performance"
+    },
+    {
+      "id": "Q_PF2",
+      "title": "Kiểm tra áp lực bộ nhớ và ứng dụng nền",
+      "group": "performance"
+    },
+    {
+      "id": "Q_PF3",
+      "title": "Cải thiện điều kiện thông gió",
+      "group": "performance"
+    },
+    {
+      "id": "Q_PF4",
+      "title": "Xem lại ứng dụng tự khởi động",
+      "group": "performance"
+    },
+    {
+      "id": "Q_NW1",
+      "title": "Kiểm tra công tắc Wi-Fi và chế độ máy bay",
+      "group": "network"
+    },
+    {
+      "id": "Q_NW2",
+      "title": "Kiểm tra router hoặc kết nối Internet chung",
+      "group": "network"
+    },
+    {
+      "id": "Q_NW3",
+      "title": "Kiểm tra phạm vi phủ sóng Wi-Fi",
+      "group": "network"
+    },
+    {
+      "id": "Q_NW4",
+      "title": "Đối chiếu cấu hình mạng trên thiết bị",
+      "group": "network"
+    },
+    {
+      "id": "Q_BA1",
+      "title": "Đối chiếu bộ sạc và khả năng nhận sạc",
+      "group": "battery"
+    },
+    {
+      "id": "Q_BA2",
+      "title": "Kiểm tra giới hạn hoặc tối ưu sạc",
+      "group": "battery"
+    },
+    {
+      "id": "Q_BA3",
+      "title": "Kiểm tra sức khỏe pin và mức dùng năng lượng",
+      "group": "battery"
+    },
+    {
+      "id": "Q_BA4",
+      "title": "Ngừng sạc và nhờ kiểm tra pin bị phồng",
+      "group": "battery"
+    },
+    {
+      "id": "Q_AU1",
+      "title": "Kiểm tra âm lượng và thiết bị phát",
+      "group": "audio"
+    },
+    {
+      "id": "Q_AU2",
+      "title": "Kiểm tra âm thanh riêng của ứng dụng",
+      "group": "audio"
+    },
+    {
+      "id": "Q_AU3",
+      "title": "Đối chiếu đường phát loa trong và tai nghe",
+      "group": "audio"
+    },
+    {
+      "id": "Q_AU4",
+      "title": "Kiểm tra quyền và thiết bị thu micro",
+      "group": "audio"
+    },
+    {
+      "id": "Q_KB1",
+      "title": "Đối chiếu bàn phím tích hợp với bàn phím rời",
+      "group": "keyboard"
+    },
+    {
+      "id": "Q_KB2",
+      "title": "Kiểm tra bố cục bàn phím và bộ gõ",
+      "group": "keyboard"
+    },
+    {
+      "id": "Q_KB3",
+      "title": "Kiểm tra công tắc touchpad",
+      "group": "keyboard"
+    },
+    {
+      "id": "Q_KB4",
+      "title": "Kiểm tra pin và kết nối thiết bị nhập",
+      "group": "keyboard"
+    },
+    {
+      "id": "Q_BL1",
+      "title": "Kiểm tra công tắc Bluetooth",
+      "group": "bluetooth"
+    },
+    {
+      "id": "Q_BL2",
+      "title": "Kiểm tra trạng thái ghép nối phụ kiện",
+      "group": "bluetooth"
+    },
+    {
+      "id": "Q_BL3",
+      "title": "Kiểm tra pin và khoảng cách phụ kiện",
+      "group": "bluetooth"
+    },
+    {
+      "id": "Q_BL4",
+      "title": "Đối chiếu ghép nối trên máy tính",
+      "group": "bluetooth"
+    },
+    {
+      "id": "Q_ST1",
+      "title": "Giải phóng dung lượng sau khi xem lại tệp",
+      "group": "storage"
+    },
+    {
+      "id": "Q_ST2",
+      "title": "Đối chiếu cổng và kết nối ổ USB",
+      "group": "storage"
+    },
+    {
+      "id": "Q_ST3",
+      "title": "Ưu tiên sao lưu trước khi xử lý lỗi lưu trữ",
+      "group": "storage"
+    },
+    {
+      "id": "Q_ST4",
+      "title": "Nhờ hỗ trợ khi lỗi đọc ghi tiếp tục",
+      "group": "storage"
+    },
+    {
+      "id": "Q_SU1",
+      "title": "Ghi nhận mã lỗi và thời điểm khởi động",
+      "group": "startup"
+    },
+    {
+      "id": "Q_SU2",
+      "title": "Đối chiếu phụ kiện trong quá trình bật máy",
+      "group": "startup"
+    },
+    {
+      "id": "Q_SU3",
+      "title": "Chuẩn bị phương án khôi phục phù hợp",
+      "group": "startup"
+    },
+    {
+      "id": "Q_SU4",
+      "title": "Tìm khóa BitLocker trong tài khoản của chủ máy",
+      "group": "startup"
+    },
+    {
+      "id": "Q_CA1",
+      "title": "Kiểm tra nắp che và camera được chọn",
+      "group": "camera"
+    },
+    {
+      "id": "Q_CA2",
+      "title": "Kiểm tra quyền camera của ứng dụng",
+      "group": "camera"
+    },
+    {
+      "id": "Q_CA3",
+      "title": "Đối chiếu ứng dụng đang chiếm camera",
+      "group": "camera"
+    },
+    {
+      "id": "Q_CA4",
+      "title": "Đối chiếu cổng kết nối camera rời",
+      "group": "camera"
+    },
+    {
+      "id": "Q_PR1",
+      "title": "Kiểm tra máy in đích và hàng đợi",
+      "group": "printer"
+    },
+    {
+      "id": "Q_PR2",
+      "title": "Kiểm tra kết nối hoặc trạng thái ngoại tuyến",
+      "group": "printer"
+    },
+    {
+      "id": "Q_PR3",
+      "title": "Kiểm tra giấy và thông báo trên máy in",
+      "group": "printer"
+    },
+    {
+      "id": "Q_PR4",
+      "title": "Đối chiếu cấu hình in trên máy tính",
+      "group": "printer"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "conditions": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conclusion": "D",
+      "name": "Khoanh vùng cụm màn hình",
+      "group": "display",
+      "active": true,
+      "seedKey": "catalog-3:R1"
+    },
+    {
+      "id": "R2",
+      "conditions": [
+        "D",
+        "E"
+      ],
+      "conclusion": "F",
+      "name": "Kiểm tra cáp và đầu nối",
+      "group": "display",
+      "active": true,
+      "seedKey": "catalog-3:R2"
+    },
+    {
+      "id": "R3",
+      "conditions": [
+        "A",
+        "H",
+        "I"
+      ],
+      "conclusion": "L",
+      "name": "Khoanh vùng hệ thống tản nhiệt",
+      "group": "performance",
+      "active": true,
+      "seedKey": "catalog-3:R3"
+    },
+    {
+      "id": "R4",
+      "conditions": [
+        "J",
+        "K"
+      ],
+      "conclusion": "M",
+      "name": "Khoanh vùng kết nối trên thiết bị",
+      "group": "network",
+      "active": true,
+      "seedKey": "catalog-3:R4"
+    },
+    {
+      "id": "R5",
+      "conditions": [
+        "B",
+        "DS1"
+      ],
+      "conclusion": "Q_DS1",
+      "name": "Kiểm tra độ sáng màn hình",
+      "group": "display",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R5"
+    },
+    {
+      "id": "R6",
+      "conditions": [
+        "DS2",
+        "DS3"
+      ],
+      "conclusion": "Q_DS2",
+      "name": "Kiểm tra cáp và nguồn tín hiệu màn hình rời",
+      "group": "display",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R6"
+    },
+    {
+      "id": "R7",
+      "conditions": [
+        "DS4",
+        "DS5"
+      ],
+      "conclusion": "Q_DS3",
+      "name": "Kiểm tra thiết lập hiển thị trong ứng dụng",
+      "group": "display",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R7"
+    },
+    {
+      "id": "R8",
+      "conditions": [
+        "A",
+        "DS6"
+      ],
+      "conclusion": "Q_DS4",
+      "name": "Kiểm tra cấu hình và trình điều khiển hình ảnh",
+      "group": "display",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R8"
+    },
+    {
+      "id": "R9",
+      "conditions": [
+        "Q_DS2",
+        "DS6"
+      ],
+      "conclusion": "Q_DS4",
+      "name": "Kiểm tra cấu hình và trình điều khiển hình ảnh",
+      "group": "display",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R9"
+    },
+    {
+      "id": "R10",
+      "conditions": [
+        "PW1",
+        "PW2",
+        "PW4"
+      ],
+      "conclusion": "Q_PW1",
+      "name": "Kiểm tra đường cấp điện và bộ sạc",
+      "group": "power",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R10"
+    },
+    {
+      "id": "R11",
+      "conditions": [
+        "PW3"
+      ],
+      "conclusion": "Q_PW2",
+      "name": "Ngừng dùng bộ sạc có dấu hiệu hư hỏng",
+      "group": "power",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R11"
+    },
+    {
+      "id": "R12",
+      "conditions": [
+        "PW6",
+        "A"
+      ],
+      "conclusion": "Q_PW3",
+      "name": "Đối chiếu pin với nguồn điện ngoài",
+      "group": "power",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R12"
+    },
+    {
+      "id": "R13",
+      "conditions": [
+        "PW7"
+      ],
+      "conclusion": "Q_PW4",
+      "name": "Tra mã đèn hoặc tiếng bíp theo hãng",
+      "group": "power",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R13"
+    },
+    {
+      "id": "R14",
+      "conditions": [
+        "PW1",
+        "PW5"
+      ],
+      "conclusion": "Q_PW1",
+      "name": "Kiểm tra đường cấp điện và bộ sạc",
+      "group": "power",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R14"
+    },
+    {
+      "id": "R15",
+      "conditions": [
+        "PF1",
+        "PF6"
+      ],
+      "conclusion": "Q_PF1",
+      "name": "Kiểm tra tác vụ chiếm tài nguyên CPU",
+      "group": "performance",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R15"
+    },
+    {
+      "id": "R16",
+      "conditions": [
+        "PF2",
+        "PF7"
+      ],
+      "conclusion": "Q_PF2",
+      "name": "Kiểm tra áp lực bộ nhớ và ứng dụng nền",
+      "group": "performance",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R16"
+    },
+    {
+      "id": "R17",
+      "conditions": [
+        "H",
+        "PF4"
+      ],
+      "conclusion": "Q_PF3",
+      "name": "Cải thiện điều kiện thông gió",
+      "group": "performance",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R17"
+    },
+    {
+      "id": "R18",
+      "conditions": [
+        "PF3",
+        "PF5"
+      ],
+      "conclusion": "Q_PF4",
+      "name": "Xem lại ứng dụng tự khởi động",
+      "group": "performance",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R18"
+    },
+    {
+      "id": "R19",
+      "conditions": [
+        "Q_PF2",
+        "PF3"
+      ],
+      "conclusion": "Q_PF4",
+      "name": "Xem lại ứng dụng tự khởi động",
+      "group": "performance",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R19"
+    },
+    {
+      "id": "R20",
+      "conditions": [
+        "J",
+        "NW1"
+      ],
+      "conclusion": "Q_NW1",
+      "name": "Kiểm tra công tắc Wi-Fi và chế độ máy bay",
+      "group": "network",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R20"
+    },
+    {
+      "id": "R21",
+      "conditions": [
+        "NW3",
+        "NW7"
+      ],
+      "conclusion": "Q_NW2",
+      "name": "Kiểm tra router hoặc kết nối Internet chung",
+      "group": "network",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R21"
+    },
+    {
+      "id": "R22",
+      "conditions": [
+        "NW5",
+        "NW6"
+      ],
+      "conclusion": "Q_NW3",
+      "name": "Kiểm tra phạm vi phủ sóng Wi-Fi",
+      "group": "network",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R22"
+    },
+    {
+      "id": "R23",
+      "conditions": [
+        "J",
+        "K",
+        "NW4"
+      ],
+      "conclusion": "Q_NW4",
+      "name": "Đối chiếu cấu hình mạng trên thiết bị",
+      "group": "network",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R23"
+    },
+    {
+      "id": "R24",
+      "conditions": [
+        "J",
+        "NW2"
+      ],
+      "conclusion": "Q_NW1",
+      "name": "Kiểm tra công tắc Wi-Fi và chế độ máy bay",
+      "group": "network",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R24"
+    },
+    {
+      "id": "R25",
+      "conditions": [
+        "BA1",
+        "BA2",
+        "BA7"
+      ],
+      "conclusion": "Q_BA1",
+      "name": "Đối chiếu bộ sạc và khả năng nhận sạc",
+      "group": "battery",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R25"
+    },
+    {
+      "id": "R26",
+      "conditions": [
+        "BA1",
+        "BA3"
+      ],
+      "conclusion": "Q_BA2",
+      "name": "Kiểm tra giới hạn hoặc tối ưu sạc",
+      "group": "battery",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R26"
+    },
+    {
+      "id": "R27",
+      "conditions": [
+        "BA4",
+        "BA5"
+      ],
+      "conclusion": "Q_BA3",
+      "name": "Kiểm tra sức khỏe pin và mức dùng năng lượng",
+      "group": "battery",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R27"
+    },
+    {
+      "id": "R28",
+      "conditions": [
+        "BA6"
+      ],
+      "conclusion": "Q_BA4",
+      "name": "Ngừng sạc và nhờ kiểm tra pin bị phồng",
+      "group": "battery",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R28"
+    },
+    {
+      "id": "R29",
+      "conditions": [
+        "BA4",
+        "BA8"
+      ],
+      "conclusion": "Q_BA3",
+      "name": "Kiểm tra sức khỏe pin và mức dùng năng lượng",
+      "group": "battery",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R29"
+    },
+    {
+      "id": "R30",
+      "conditions": [
+        "AU1",
+        "AU2"
+      ],
+      "conclusion": "Q_AU1",
+      "name": "Kiểm tra âm lượng và thiết bị phát",
+      "group": "audio",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R30"
+    },
+    {
+      "id": "R31",
+      "conditions": [
+        "AU1",
+        "AU5"
+      ],
+      "conclusion": "Q_AU2",
+      "name": "Kiểm tra âm thanh riêng của ứng dụng",
+      "group": "audio",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R31"
+    },
+    {
+      "id": "R32",
+      "conditions": [
+        "AU1",
+        "AU4"
+      ],
+      "conclusion": "Q_AU3",
+      "name": "Đối chiếu đường phát loa trong và tai nghe",
+      "group": "audio",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R32"
+    },
+    {
+      "id": "R33",
+      "conditions": [
+        "AU6",
+        "AU7"
+      ],
+      "conclusion": "Q_AU4",
+      "name": "Kiểm tra quyền và thiết bị thu micro",
+      "group": "audio",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R33"
+    },
+    {
+      "id": "R34",
+      "conditions": [
+        "AU1",
+        "AU3"
+      ],
+      "conclusion": "Q_AU1",
+      "name": "Kiểm tra âm lượng và thiết bị phát",
+      "group": "audio",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R34"
+    },
+    {
+      "id": "R35",
+      "conditions": [
+        "KB1",
+        "KB2"
+      ],
+      "conclusion": "Q_KB1",
+      "name": "Đối chiếu bàn phím tích hợp với bàn phím rời",
+      "group": "keyboard",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R35"
+    },
+    {
+      "id": "R36",
+      "conditions": [
+        "KB3",
+        "KB4"
+      ],
+      "conclusion": "Q_KB2",
+      "name": "Kiểm tra bố cục bàn phím và bộ gõ",
+      "group": "keyboard",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R36"
+    },
+    {
+      "id": "R37",
+      "conditions": [
+        "KB5",
+        "KB6"
+      ],
+      "conclusion": "Q_KB3",
+      "name": "Kiểm tra công tắc touchpad",
+      "group": "keyboard",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R37"
+    },
+    {
+      "id": "R38",
+      "conditions": [
+        "KB8"
+      ],
+      "conclusion": "Q_KB4",
+      "name": "Kiểm tra pin và kết nối thiết bị nhập",
+      "group": "keyboard",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R38"
+    },
+    {
+      "id": "R39",
+      "conditions": [
+        "KB5",
+        "KB7"
+      ],
+      "conclusion": "Q_KB3",
+      "name": "Kiểm tra công tắc touchpad",
+      "group": "keyboard",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R39"
+    },
+    {
+      "id": "R40",
+      "conditions": [
+        "BL1",
+        "BL2"
+      ],
+      "conclusion": "Q_BL1",
+      "name": "Kiểm tra công tắc Bluetooth",
+      "group": "bluetooth",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R40"
+    },
+    {
+      "id": "R41",
+      "conditions": [
+        "BL1",
+        "BL3"
+      ],
+      "conclusion": "Q_BL2",
+      "name": "Kiểm tra trạng thái ghép nối phụ kiện",
+      "group": "bluetooth",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R41"
+    },
+    {
+      "id": "R42",
+      "conditions": [
+        "BL6",
+        "BL7"
+      ],
+      "conclusion": "Q_BL3",
+      "name": "Kiểm tra pin và khoảng cách phụ kiện",
+      "group": "bluetooth",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R42"
+    },
+    {
+      "id": "R43",
+      "conditions": [
+        "BL1",
+        "BL5"
+      ],
+      "conclusion": "Q_BL4",
+      "name": "Đối chiếu ghép nối trên máy tính",
+      "group": "bluetooth",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R43"
+    },
+    {
+      "id": "R44",
+      "conditions": [
+        "BL1",
+        "BL4"
+      ],
+      "conclusion": "Q_BL2",
+      "name": "Kiểm tra trạng thái ghép nối phụ kiện",
+      "group": "bluetooth",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R44"
+    },
+    {
+      "id": "R45",
+      "conditions": [
+        "ST1",
+        "ST2"
+      ],
+      "conclusion": "Q_ST1",
+      "name": "Giải phóng dung lượng sau khi xem lại tệp",
+      "group": "storage",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R45"
+    },
+    {
+      "id": "R46",
+      "conditions": [
+        "ST3",
+        "ST5"
+      ],
+      "conclusion": "Q_ST2",
+      "name": "Đối chiếu cổng và kết nối ổ USB",
+      "group": "storage",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R46"
+    },
+    {
+      "id": "R47",
+      "conditions": [
+        "ST6",
+        "ST7"
+      ],
+      "conclusion": "Q_ST3",
+      "name": "Ưu tiên sao lưu trước khi xử lý lỗi lưu trữ",
+      "group": "storage",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R47"
+    },
+    {
+      "id": "R48",
+      "conditions": [
+        "ST6"
+      ],
+      "conclusion": "Q_ST4",
+      "name": "Nhờ hỗ trợ khi lỗi đọc ghi tiếp tục",
+      "group": "storage",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R48"
+    },
+    {
+      "id": "R49",
+      "conditions": [
+        "ST3",
+        "ST4"
+      ],
+      "conclusion": "Q_ST2",
+      "name": "Đối chiếu cổng và kết nối ổ USB",
+      "group": "storage",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R49"
+    },
+    {
+      "id": "R50",
+      "conditions": [
+        "SU1",
+        "SU3"
+      ],
+      "conclusion": "Q_SU1",
+      "name": "Ghi nhận mã lỗi và thời điểm khởi động",
+      "group": "startup",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R50"
+    },
+    {
+      "id": "R51",
+      "conditions": [
+        "SU5",
+        "SU6"
+      ],
+      "conclusion": "Q_SU2",
+      "name": "Đối chiếu phụ kiện trong quá trình bật máy",
+      "group": "startup",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R51"
+    },
+    {
+      "id": "R52",
+      "conditions": [
+        "SU2",
+        "SU4"
+      ],
+      "conclusion": "Q_SU3",
+      "name": "Chuẩn bị phương án khôi phục phù hợp",
+      "group": "startup",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R52"
+    },
+    {
+      "id": "R53",
+      "conditions": [
+        "SU7"
+      ],
+      "conclusion": "Q_SU4",
+      "name": "Tìm khóa BitLocker trong tài khoản của chủ máy",
+      "group": "startup",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R53"
+    },
+    {
+      "id": "R54",
+      "conditions": [
+        "SU2",
+        "SU3"
+      ],
+      "conclusion": "Q_SU1",
+      "name": "Ghi nhận mã lỗi và thời điểm khởi động",
+      "group": "startup",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R54"
+    },
+    {
+      "id": "R55",
+      "conditions": [
+        "CA1",
+        "CA2"
+      ],
+      "conclusion": "Q_CA1",
+      "name": "Kiểm tra nắp che và camera được chọn",
+      "group": "camera",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R55"
+    },
+    {
+      "id": "R56",
+      "conditions": [
+        "CA1",
+        "CA3"
+      ],
+      "conclusion": "Q_CA2",
+      "name": "Kiểm tra quyền camera của ứng dụng",
+      "group": "camera",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R56"
+    },
+    {
+      "id": "R57",
+      "conditions": [
+        "CA1",
+        "CA4",
+        "CA7"
+      ],
+      "conclusion": "Q_CA3",
+      "name": "Đối chiếu ứng dụng đang chiếm camera",
+      "group": "camera",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R57"
+    },
+    {
+      "id": "R58",
+      "conditions": [
+        "CA1",
+        "CA6"
+      ],
+      "conclusion": "Q_CA4",
+      "name": "Đối chiếu cổng kết nối camera rời",
+      "group": "camera",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R58"
+    },
+    {
+      "id": "R59",
+      "conditions": [
+        "CA1",
+        "CA5"
+      ],
+      "conclusion": "Q_CA1",
+      "name": "Kiểm tra nắp che và camera được chọn",
+      "group": "camera",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R59"
+    },
+    {
+      "id": "R60",
+      "conditions": [
+        "PR1",
+        "PR7"
+      ],
+      "conclusion": "Q_PR1",
+      "name": "Kiểm tra máy in đích và hàng đợi",
+      "group": "printer",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R60"
+    },
+    {
+      "id": "R61",
+      "conditions": [
+        "PR2",
+        "PR3"
+      ],
+      "conclusion": "Q_PR2",
+      "name": "Kiểm tra kết nối hoặc trạng thái ngoại tuyến",
+      "group": "printer",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R61"
+    },
+    {
+      "id": "R62",
+      "conditions": [
+        "PR1",
+        "PR5"
+      ],
+      "conclusion": "Q_PR3",
+      "name": "Kiểm tra giấy và thông báo trên máy in",
+      "group": "printer",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R62"
+    },
+    {
+      "id": "R63",
+      "conditions": [
+        "PR1",
+        "PR6"
+      ],
+      "conclusion": "Q_PR4",
+      "name": "Đối chiếu cấu hình in trên máy tính",
+      "group": "printer",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R63"
+    },
+    {
+      "id": "R64",
+      "conditions": [
+        "PR1",
+        "PR4"
+      ],
+      "conclusion": "Q_PR1",
+      "name": "Kiểm tra máy in đích và hàng đợi",
+      "group": "printer",
+      "active": true,
+      "kind": "check-direction",
+      "seedKey": "catalog-3:R64"
+    }
+  ],
+  "groups": [
+    {
+      "id": "display",
+      "name": "Màn hình & hiển thị",
+      "desc": "Màn hình đen, nhấp nháy, sai màu",
+      "icon": "monitor",
+      "tone": "purple",
+      "guide": "screen",
+      "questions": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "DS1",
+        "DS2",
+        "DS3",
+        "DS4",
+        "DS5",
+        "DS6"
+      ]
+    },
+    {
+      "id": "power",
+      "name": "Nguồn & khởi động",
+      "desc": "Không lên nguồn, đèn nháy, tự tắt",
+      "icon": "power",
+      "tone": "orange",
+      "guide": "power-check",
+      "questions": [
+        "A",
+        "G",
+        "I",
+        "PW1",
+        "PW2",
+        "PW3",
+        "PW4",
+        "PW5",
+        "PW6",
+        "PW7"
+      ]
+    },
+    {
+      "id": "performance",
+      "name": "Nhiệt độ & hiệu năng",
+      "desc": "Máy nóng, giật chậm, quạt chạy nhiều",
+      "icon": "thermometer",
+      "tone": "rose",
+      "guide": "hot",
+      "questions": [
+        "H",
+        "G",
+        "I",
+        "PF1",
+        "PF2",
+        "PF3",
+        "PF4",
+        "PF5",
+        "PF6",
+        "PF7"
+      ]
+    },
+    {
+      "id": "network",
+      "name": "Wi-Fi & Internet",
+      "desc": "Mất mạng, sóng yếu, không có Internet",
+      "icon": "wifi",
+      "tone": "blue",
+      "guide": "wifi",
+      "questions": [
+        "J",
+        "K",
+        "NW1",
+        "NW2",
+        "NW3",
+        "NW4",
+        "NW5",
+        "NW6",
+        "NW7"
+      ]
+    },
+    {
+      "id": "battery",
+      "name": "Pin & sạc",
+      "desc": "Không nhận sạc, tụt pin, pin cần bảo dưỡng",
+      "icon": "battery",
+      "tone": "mint",
+      "guide": "charging",
+      "devices": [
+        "laptop"
+      ],
+      "questions": [
+        "PW6",
+        "BA1",
+        "BA2",
+        "BA3",
+        "BA4",
+        "BA5",
+        "BA6",
+        "BA7",
+        "BA8"
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "Âm thanh & micro",
+      "desc": "Mất tiếng, sai đầu ra, micro không thu",
+      "icon": "volume",
+      "tone": "peach",
+      "guide": "no-sound",
+      "questions": [
+        "AU1",
+        "AU2",
+        "AU3",
+        "AU4",
+        "AU5",
+        "AU6",
+        "AU7",
+        "AU8"
+      ]
+    },
+    {
+      "id": "keyboard",
+      "name": "Bàn phím & chuột",
+      "desc": "Liệt phím, sai ký tự, touchpad không nhận",
+      "icon": "keyboard",
+      "tone": "blue",
+      "guide": "keyboard-care",
+      "questions": [
+        "KB1",
+        "KB2",
+        "KB3",
+        "KB4",
+        "KB5",
+        "KB6",
+        "KB7",
+        "KB8"
+      ]
+    },
+    {
+      "id": "bluetooth",
+      "name": "Bluetooth & phụ kiện",
+      "desc": "Không ghép nối, kết nối chập chờn",
+      "icon": "bluetooth",
+      "tone": "purple",
+      "guide": "bluetooth-pairing",
+      "questions": [
+        "BL1",
+        "BL2",
+        "BL3",
+        "BL4",
+        "BL5",
+        "BL6",
+        "BL7"
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "Ổ đĩa & dữ liệu",
+      "desc": "Đầy bộ nhớ, không nhận USB, lỗi đọc ghi",
+      "icon": "drive",
+      "tone": "orange",
+      "guide": "storage-space",
+      "questions": [
+        "ST1",
+        "ST2",
+        "ST3",
+        "ST4",
+        "ST5",
+        "ST6",
+        "ST7"
+      ]
+    },
+    {
+      "id": "startup",
+      "name": "Lỗi hệ điều hành",
+      "desc": "Kẹt logo, màn hình lỗi, yêu cầu khôi phục",
+      "icon": "code",
+      "tone": "rose",
+      "guide": "startup-recovery",
+      "questions": [
+        "SU1",
+        "SU2",
+        "SU3",
+        "SU4",
+        "SU5",
+        "SU6",
+        "SU7",
+        "PW7"
+      ]
+    },
+    {
+      "id": "camera",
+      "name": "Camera & cuộc gọi",
+      "desc": "Mất hình webcam, chọn sai camera",
+      "icon": "camera",
+      "tone": "mint",
+      "guide": "camera-check",
+      "questions": [
+        "CA1",
+        "CA2",
+        "CA3",
+        "CA4",
+        "CA5",
+        "CA6",
+        "CA7"
+      ]
+    },
+    {
+      "id": "printer",
+      "name": "Máy in & kết nối in",
+      "desc": "Không in được, ngoại tuyến, kẹt hàng đợi",
+      "icon": "printer",
+      "tone": "blue",
+      "guide": "printer-offline",
+      "questions": [
+        "PR1",
+        "PR2",
+        "PR3",
+        "PR4",
+        "PR5",
+        "PR6",
+        "PR7"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hot",
+      "group": "performance",
+      "tag": "CHĂM SÓC THIẾT BỊ",
+      "title": "Máy nóng bất thường? Bắt đầu từ những điều nhỏ.",
+      "desc": "Kiểm tra nơi đặt máy, ứng dụng đang chạy và dấu hiệu cần ghi lại.",
+      "icon": "thermometer",
+      "tone": "peach",
+      "platform": "Mọi hệ điều hành",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Nhìn lại nơi đặt máy",
+          "Đặt máy trên mặt phẳng cứng, để thoáng các khe gió. Tránh dùng trên gối hoặc chăn."
+        ],
+        [
+          "Ghi nhận lúc máy nóng",
+          "Máy nóng khi mở ứng dụng nào? Ghi lại tác vụ, tiếng quạt và thời điểm thay vì chỉ mô tả “rất nóng”."
+        ],
+        [
+          "Đối chiếu mức dùng tài nguyên",
+          "Xem ứng dụng nào đang dùng nhiều CPU hoặc RAM. Lưu công việc trước khi đóng ứng dụng không cần thiết."
+        ],
+        [
+          "Nhận biết lúc cần hỗ trợ",
+          "Có mùi khét hoặc pin phồng thì dừng sử dụng và nhờ kiểm tra. Đừng tự ép vỏ máy hoặc tháo pin."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Hiệu năng máy tính",
+        "url": "https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "screen",
+      "group": "display",
+      "tag": "TỰ KIỂM TRA",
+      "title": "Màn hình đen chưa chắc máy đã hỏng.",
+      "desc": "Phân biệt nguồn điện, độ sáng và đường hiển thị.",
+      "icon": "monitor",
+      "tone": "lavender",
+      "platform": "Mọi hệ điều hành",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Quan sát đèn báo",
+          "Ghi lại máy có đèn, tiếng quạt hoặc âm thanh khởi động không."
+        ],
+        [
+          "Kiểm tra độ sáng",
+          "Xem mức sáng và trạng thái ngủ của máy. Với màn hình rời, kiểm tra nguồn riêng của màn hình."
+        ],
+        [
+          "Đối chiếu màn hình ngoài",
+          "Nếu có màn hình ngoài, ghi nhận nó có hiển thị không; chưa cần kết luận linh kiện bị hỏng."
+        ],
+        [
+          "Ghi đúng tình trạng",
+          "Màn hình đen hoàn toàn, có con trỏ hay báo No signal là những thông tin khác nhau."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Apple · Màn hình Mac bị tối",
+        "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp1025/27/mac/27"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "wifi",
+      "group": "network",
+      "tag": "KẾT NỐI MỖI NGÀY",
+      "title": "Wi-Fi có sóng nhưng không vào được mạng.",
+      "desc": "Phân biệt vấn đề của máy với kết nối Internet chung.",
+      "icon": "wifi",
+      "tone": "sky",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Kiểm tra trạng thái mạng",
+          "Đọc đúng trạng thái Wi-Fi, chế độ máy bay và thông báo Internet."
+        ],
+        [
+          "Thử trên thiết bị khác",
+          "Đối chiếu với điện thoại đang dùng cùng mạng, không dùng dữ liệu di động."
+        ],
+        [
+          "So sánh vị trí",
+          "Ghi lại kết nối ở gần router và ở nơi thường làm việc."
+        ],
+        [
+          "Lưu thông tin hữu ích",
+          "Ghi tên mạng và thời điểm mất kết nối; không ghi mật khẩu vào hồ sơ."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Wi-Fi trong Windows",
+        "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "charging",
+      "group": "battery",
+      "tag": "PIN & NĂNG LƯỢNG",
+      "title": "Cắm sạc rồi mà pin vẫn đứng yên?",
+      "desc": "Đối chiếu bộ sạc, trạng thái pin và giới hạn sạc.",
+      "icon": "battery",
+      "tone": "sage",
+      "platform": "macOS / tham khảo hãng",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Kiểm tra bộ sạc",
+          "Đối chiếu công suất và chuẩn sạc theo hướng dẫn máy. Cùng đầu cắm chưa chắc cùng khả năng cấp điện."
+        ],
+        [
+          "Xem giới hạn sạc",
+          "Kiểm tra tính năng tối ưu hoặc giới hạn sạc trước khi coi việc dừng sạc là lỗi."
+        ],
+        [
+          "Ghi lại thông báo",
+          "Lưu mức pin, thông báo sạc và tình trạng pin được hệ điều hành hiển thị."
+        ],
+        [
+          "Nhờ kiểm tra khi cần",
+          "Dây sạc hỏng hoặc pin phồng cần được kiểm tra trực tiếp; không tiếp tục thử nhiều lần."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Apple · Pin Mac không sạc",
+        "url": "https://support.apple.com/en-euro/guide/mac-help/mh29198/27/mac/27"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "battery-life",
+      "group": "battery",
+      "tag": "THÓI QUEN SỬ DỤNG",
+      "title": "Pin hết nhanh: ghi lại điều gì trước?",
+      "desc": "Theo dõi mức pin trong cùng điều kiện sử dụng.",
+      "icon": "battery",
+      "tone": "sage",
+      "platform": "Mọi hệ điều hành",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Chọn một khoảng sử dụng",
+          "Ghi mức pin lúc bắt đầu và kết thúc, cùng độ sáng màn hình."
+        ],
+        [
+          "Ghi rõ công việc",
+          "Họp trực tuyến, dựng video và đọc văn bản tạo tải khác nhau. So sánh các phiên có tác vụ tương tự."
+        ],
+        [
+          "Xem báo cáo có sẵn",
+          "Nếu hệ điều hành có báo cáo sức khỏe pin hoặc dùng năng lượng, lưu lại tên ứng dụng nổi bật."
+        ],
+        [
+          "Giữ hồ sơ theo thời gian",
+          "Không kết luận từ một lần tụt pin. Ghi nhận thêm vài phiên sử dụng và thông báo của máy."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Chăm sóc pin trong Windows",
+        "url": "https://support.microsoft.com/en-us/windows/experience/power-battery/caring-for-your-battery-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "no-sound",
+      "group": "audio",
+      "tag": "ÂM THANH RÕ RÀNG",
+      "title": "Máy mất tiếng: kiểm tra đầu ra trước.",
+      "desc": "Loa, tai nghe và màn hình HDMI có thể là các đầu phát khác nhau.",
+      "icon": "volume",
+      "tone": "sand",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Kiểm tra âm lượng",
+          "Xem cả mức âm lượng hệ thống và trong ứng dụng đang phát."
+        ],
+        [
+          "Chọn đúng thiết bị",
+          "Kiểm tra tên đầu ra đang dùng: loa máy, tai nghe hay màn hình ngoài."
+        ],
+        [
+          "Thử cùng một nội dung",
+          "So sánh cùng đoạn âm thanh trên loa và tai nghe nếu có."
+        ],
+        [
+          "Ghi phạm vi lỗi",
+          "Lỗi ở mọi ứng dụng hay chỉ một ứng dụng giúp lần kiểm tra tiếp theo rõ hơn."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Âm thanh trong Windows",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "microphone",
+      "group": "audio",
+      "tag": "HỌP TRỰC TUYẾN",
+      "title": "Micro không thu tiếng trong cuộc họp.",
+      "desc": "Phân biệt quyền truy cập với lựa chọn thiết bị thu.",
+      "icon": "volume",
+      "tone": "sand",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Kiểm tra mute",
+          "Xem trạng thái tắt tiếng trên tai nghe và trong ứng dụng họp."
+        ],
+        [
+          "Chọn micro đúng",
+          "Đối chiếu tên đầu vào âm thanh với micro bạn muốn dùng."
+        ],
+        [
+          "Kiểm tra quyền",
+          "Xem quyền micro của ứng dụng; trình duyệt còn có quyền riêng cho trang web."
+        ],
+        [
+          "So sánh công cụ khác",
+          "Thử công cụ ghi âm sẵn có rồi ghi lại ứng dụng nào có tiếng, ứng dụng nào không."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Âm thanh trong Windows",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "keyboard-care",
+      "group": "keyboard",
+      "tag": "GÕ PHÍM THOẢI MÁI",
+      "title": "Phím không nhận hay bố cục chưa đúng?",
+      "desc": "Tách dấu hiệu gõ sai ký tự với phím không phản hồi.",
+      "icon": "keyboard",
+      "tone": "sky",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Ghi lại phím gặp lỗi",
+          "Thử trong một trình soạn thảo đơn giản, không nhập mật khẩu."
+        ],
+        [
+          "Kiểm tra ngôn ngữ",
+          "Xem bộ gõ và bố cục bàn phím đang chọn có đúng với nhu cầu không."
+        ],
+        [
+          "Đối chiếu bàn phím ngoài",
+          "Nếu có bàn phím rời, thử cùng thao tác để ghi nhận sự khác biệt."
+        ],
+        [
+          "Quan sát phụ kiện",
+          "Với bàn phím không dây, kiểm tra nguồn và pin theo hướng dẫn của thiết bị."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Bàn phím và chuột",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "touchpad",
+      "group": "keyboard",
+      "tag": "ĐIỀU KHIỂN THIẾT BỊ",
+      "title": "Touchpad im lặng, chuột ngoài vẫn chạy.",
+      "desc": "Ghi nhận công tắc touchpad và phạm vi lỗi.",
+      "icon": "laptop",
+      "tone": "lavender",
+      "platform": "Laptop",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Kiểm tra công tắc",
+          "Xem cài đặt touchpad và phím chức năng của đúng mẫu máy."
+        ],
+        [
+          "Thử nhiều cửa sổ",
+          "Ghi lại touchpad không hoạt động ở mọi nơi hay chỉ trong một ứng dụng."
+        ],
+        [
+          "Đối chiếu chuột rời",
+          "Nếu chuột ngoài điều khiển được, dùng nó để lưu công việc và ghi lại thông tin máy."
+        ],
+        [
+          "Không tháo vỏ để thử",
+          "Nếu tình trạng kéo dài, mang thông tin quan sát được tới người hỗ trợ."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Bàn phím và chuột",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/input-devices/mouse-and-keyboard-problems-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "bluetooth-pairing",
+      "group": "bluetooth",
+      "tag": "PHỤ KIỆN KHÔNG DÂY",
+      "title": "Ghép nối Bluetooth đúng từ bước đầu.",
+      "desc": "Nguồn phụ kiện, chế độ ghép nối và kết nối đang có.",
+      "icon": "bluetooth",
+      "tone": "lavender",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Xem công tắc Bluetooth",
+          "Kiểm tra Bluetooth của máy đã bật và phụ kiện có đủ pin."
+        ],
+        [
+          "Vào chế độ ghép nối",
+          "Làm theo hướng dẫn đúng mẫu tai nghe, chuột hoặc bàn phím."
+        ],
+        [
+          "Kiểm tra kết nối cũ",
+          "Phụ kiện có thể vẫn đang nối với điện thoại hoặc máy khác."
+        ],
+        [
+          "Thử trong phạm vi gần",
+          "Đặt phụ kiện gần máy, ghi lại kết quả và thông báo nếu vẫn không ghép được."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Kết nối Bluetooth",
+        "url": "https://support.microsoft.com/en-gb/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "bluetooth-drop",
+      "group": "bluetooth",
+      "tag": "KẾT NỐI ỔN ĐỊNH",
+      "title": "Phụ kiện Bluetooth thường xuyên ngắt.",
+      "desc": "Ghi lại pin, khoảng cách và thời điểm mất kết nối.",
+      "icon": "bluetooth",
+      "tone": "lavender",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Ghi thời điểm ngắt",
+          "Sự cố xảy ra sau khi máy ngủ hay ngay trong lúc sử dụng?"
+        ],
+        [
+          "Kiểm tra pin",
+          "Quan sát đèn báo hoặc mức pin hiển thị, không dựa vào thời gian đã sạc."
+        ],
+        [
+          "Đối chiếu khoảng cách",
+          "So sánh trong phạm vi gần, ít vật cản."
+        ],
+        [
+          "Thử từng phụ kiện",
+          "Ghi rõ chỉ một phụ kiện gặp lỗi hay nhiều thiết bị cùng mất kết nối."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Kết nối Bluetooth",
+        "url": "https://support.microsoft.com/en-gb/windows/hardware/bluetooth/fix-bluetooth-problems-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "storage-space",
+      "group": "storage",
+      "tag": "SẮP XẾP DỮ LIỆU",
+      "title": "Ổ hệ thống gần đầy: dọn có chọn lọc.",
+      "desc": "Bắt đầu bằng việc xem dung lượng và hiểu tệp sẽ xóa.",
+      "icon": "drive",
+      "tone": "peach",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Xem dung lượng",
+          "Mở phần lưu trữ để biết ổ nào đang thiếu chỗ và nhóm dữ liệu chiếm nhiều nhất."
+        ],
+        [
+          "Xem đề xuất dọn dẹp",
+          "Đọc từng mục và danh sách tệp trước khi chọn xóa."
+        ],
+        [
+          "Giữ bản sao cần thiết",
+          "Tệp cá nhân quan trọng cần có bản sao được kiểm tra trước khi di chuyển hoặc xóa."
+        ],
+        [
+          "Kiểm tra lại sau đó",
+          "Ghi mức dung lượng trống mới và xem thao tác lưu tệp còn báo lỗi không."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Dung lượng lưu trữ",
+        "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "usb-drive",
+      "group": "storage",
+      "tag": "THIẾT BỊ LƯU TRỮ",
+      "title": "Cắm USB nhưng không thấy ổ đĩa.",
+      "desc": "Ghi nhận cổng, cáp và khả năng hoạt động trên máy khác.",
+      "icon": "drive",
+      "tone": "peach",
+      "platform": "Mọi hệ điều hành",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Ghi lại biểu hiện",
+          "Có đèn, âm báo kết nối hay thông báo yêu cầu định dạng không?"
+        ],
+        [
+          "Đối chiếu kết nối",
+          "Nếu thiết bị không hư hỏng vật lý, so sánh ở cổng khác hoặc máy tin cậy khác."
+        ],
+        [
+          "Giữ dữ liệu trước",
+          "Nếu ổ chứa tệp cần giữ, không định dạng chỉ để làm ổ xuất hiện."
+        ],
+        [
+          "Lưu nguyên văn lỗi",
+          "Thông báo đọc ghi và tình trạng cổng là dữ kiện hữu ích khi nhờ hỗ trợ."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Dung lượng lưu trữ",
+        "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "startup-recovery",
+      "group": "startup",
+      "tag": "KHỞI ĐỘNG & KHÔI PHỤC",
+      "title": "Máy kẹt logo: chuẩn bị thông tin trước.",
+      "desc": "Biết máy dừng ở đâu trước khi chọn cách khôi phục.",
+      "icon": "code",
+      "tone": "rose",
+      "platform": "Windows",
+      "level": "Cần thận trọng",
+      "steps": [
+        [
+          "Xác định màn hình cuối",
+          "Ghi logo, mã lỗi và máy đã tới màn hình đăng nhập hay chưa."
+        ],
+        [
+          "Ghi thay đổi gần đây",
+          "Cập nhật, phụ kiện mới hoặc lần mất điện là thông tin cần lưu."
+        ],
+        [
+          "Kiểm tra bản sao",
+          "Xác nhận dữ liệu quan trọng đang có bản sao ở đâu."
+        ],
+        [
+          "Chọn cách xử lý phù hợp",
+          "Đọc tài liệu khôi phục chính thức hoặc nhờ hỗ trợ; không đặt lại máy khi chưa hiểu dữ liệu nào sẽ bị ảnh hưởng."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Các lựa chọn khôi phục",
+        "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "power-check",
+      "group": "power",
+      "tag": "NGUỒN ĐIỆN THIẾT BỊ",
+      "title": "Máy không lên nguồn: quan sát đúng dấu hiệu.",
+      "desc": "Tách dấu hiệu không có nguồn với không có hình ảnh.",
+      "icon": "power",
+      "tone": "peach",
+      "platform": "Mọi hệ điều hành",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Quan sát nguồn",
+          "Đèn nguồn, quạt và đèn sạc có phản hồi không? Ghi chúng riêng với màn hình."
+        ],
+        [
+          "Xem trạng thái bộ sạc",
+          "Quan sát dây và đầu cắm; không dùng nếu đã hư hỏng."
+        ],
+        [
+          "Đối chiếu chuẩn sạc",
+          "Tra hướng dẫn mẫu máy trước khi thử một bộ sạc khác."
+        ],
+        [
+          "Lưu mã đèn hoặc tiếng bíp",
+          "Mỗi hãng có cách báo khác nhau. Ghi số lần nháy và mã máy để người hỗ trợ tra đúng."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Apple · Máy Mac không lên nguồn",
+        "url": "https://support.apple.com/en-us/102623"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "camera-check",
+      "group": "camera",
+      "tag": "CUỘC GỌI TRỌN VẸN",
+      "title": "Camera không lên hình trong cuộc họp.",
+      "desc": "Kiểm tra nắp che, quyền ứng dụng và camera được chọn.",
+      "icon": "camera",
+      "tone": "sage",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Nhìn nắp che",
+          "Kiểm tra công tắc riêng tư và nắp vật lý trước."
+        ],
+        [
+          "Chọn đúng camera",
+          "Đối chiếu tên webcam trong cài đặt cuộc họp."
+        ],
+        [
+          "Xem quyền ứng dụng",
+          "Kiểm tra quyền truy cập của ứng dụng hoặc trang web đang dùng."
+        ],
+        [
+          "Thử ứng dụng khác",
+          "Ghi nhận camera có hình trong ứng dụng Camera hay không và ứng dụng nào đang dùng nó."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Camera trong Windows",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/camera/camera-doesn-t-work-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "printer-offline",
+      "group": "printer",
+      "tag": "IN ẤN THUẬN TIỆN",
+      "title": "Máy in ngoại tuyến, bắt đầu kiểm tra từ đâu?",
+      "desc": "Chọn đúng máy in và kiểm tra kết nối hai thiết bị.",
+      "icon": "printer",
+      "tone": "sky",
+      "platform": "Windows",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Xem tên máy in",
+          "Kiểm tra máy in được chọn trong hộp thoại in."
+        ],
+        [
+          "Quan sát máy in",
+          "Ghi đèn báo, thông báo giấy và trạng thái kết nối."
+        ],
+        [
+          "Đối chiếu mạng",
+          "Máy in Wi-Fi và máy tính cần truy cập được nhau qua cấu hình mạng phù hợp."
+        ],
+        [
+          "Xem hàng đợi",
+          "Ghi lại lệnh đang lỗi trước khi xử lý, tránh gửi lặp quá nhiều bản in."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Máy in ngoại tuyến",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/printer/troubleshooting-offline-printer-problems-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    },
+    {
+      "id": "before-service",
+      "group": "startup",
+      "tag": "CHUẨN BỊ HỖ TRỢ",
+      "title": "Một hồ sơ rõ ràng trước khi mang máy đi sửa.",
+      "desc": "Những thông tin giúp cuộc trao đổi với kỹ thuật viên gọn hơn.",
+      "icon": "file",
+      "tone": "sand",
+      "platform": "Mọi hệ điều hành",
+      "level": "Cơ bản",
+      "steps": [
+        [
+          "Mô tả việc đang làm",
+          "Ghi tác vụ và thời điểm xảy ra sự cố thay vì chỉ ghi “máy hỏng”."
+        ],
+        [
+          "Lưu mã lỗi",
+          "Ghi đúng thông báo, đèn báo hoặc tiếng bíp nếu có."
+        ],
+        [
+          "Liệt kê điều đã thử",
+          "Mỗi phép thử nên có một kết quả rõ: có thay đổi, không thay đổi hoặc chưa rõ."
+        ],
+        [
+          "Giữ riêng thông tin bí mật",
+          "Không đưa mật khẩu, khóa khôi phục hoặc tệp riêng tư vào mô tả gửi hỗ trợ."
+        ]
+      ],
+      "time": "2 phút đọc",
+      "source": {
+        "name": "Microsoft · Các lựa chọn khôi phục",
+        "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows"
+      },
+      "reviewed": "2026-12-04"
+    }
+  ],
+  "faqs": [
+    [
+      "Tôi không biết câu trả lời thì sao?",
+      "Chọn “Chưa rõ”. Thông tin chưa quan sát được sẽ được giữ riêng với câu trả lời “Không”."
+    ],
+    [
+      "SuyLuận có tự quét máy không?",
+      "Không. Bạn cung cấp thông tin quan sát được; ứng dụng không tự đọc tệp hay quét phần cứng."
+    ],
+    [
+      "Tôi có thể kiểm tra máy tính để bàn không?",
+      "Có. Chọn loại máy ở bước đầu. Các dấu hiệu chỉ dành cho laptop sẽ được ẩn."
+    ],
+    [
+      "Máy gặp nhiều vấn đề cùng lúc thì chọn gì?",
+      "Bắt đầu với vấn đề ảnh hưởng nhiều nhất. Sau đó tạo thêm hồ sơ cho nhóm sự cố khác."
+    ],
+    [
+      "Hồ sơ có tự kết luận linh kiện hỏng không?",
+      "Hệ suy diễn đưa ra hướng kiểm tra từ dữ kiện và các luật đang bật, đồng thời giải thích từng bước. Đây không phải khẳng định chắc chắn linh kiện đã hỏng."
+    ],
+    [
+      "Tôi xem lại thông tin ở đâu?",
+      "Mở Lịch sử kiểm tra, tìm theo tên thiết bị hoặc lọc nhóm sự cố."
+    ],
+    [
+      "Tôi có thể tải hồ sơ không?",
+      "Mở hồ sơ và chọn Tải hồ sơ. Tệp văn bản chứa dấu hiệu và ghi chú bạn đã nhập."
+    ],
+    [
+      "Dữ liệu được lưu ở đâu?",
+      "Thiết bị, tập luật và hồ sơ nằm trong cơ sở dữ liệu của máy chạy ứng dụng. Cookie nhận diện không gian làm việc; đổi trình duyệt hoặc xóa cookie có thể cần nhập bản sao."
+    ],
+    [
+      "Làm sao giữ một bản sao dữ liệu?",
+      "Vào Cài đặt và chọn Xuất dữ liệu của tôi để lưu JSON. Chọn Nhập dữ liệu từ bản sao để nhập lại; bạn có thể chọn giữ hoặc thay tập luật hiện tại."
+    ],
+    [
+      "Tôi lỡ ẩn hồ sơ thì sao?",
+      "Trong Lịch sử, chọn Hồ sơ đã ẩn rồi dùng nút Khôi phục ở hồ sơ tương ứng."
+    ],
+    [
+      "Bài hướng dẫn dùng cho hệ điều hành nào?",
+      "Mỗi bài có nhãn nền tảng. Với cách bố trí cài đặt khác, đối chiếu tài liệu chính thức được dẫn cuối bài."
+    ],
+    [
+      "Tôi có cần nhập mật khẩu vào ghi chú không?",
+      "Không. Chỉ nhập triệu chứng và những điều đã thử; giữ mật khẩu và khóa khôi phục cho riêng bạn."
+    ]
+  ]
+}

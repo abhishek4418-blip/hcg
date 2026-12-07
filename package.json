@@ -1,13 +1,14 @@
 {
   "name": "suy-luan-web",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "private": true,
   "description": "SuyLuận — ứng dụng chăm sóc máy tính và kiểm tra thiết bị có hướng dẫn",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/serve.mjs",
-    "start": "node scripts/serve.mjs",
-    "check": "node --check dist/product.js && node --check dist/data.js && node --check dist/catalog.js && node --check scripts/serve.mjs && node --check scripts/build-review.mjs && node scripts/validate-catalog.mjs",
+    "dev": "python app.py",
+    "start": "python app.py",
+    "check": "node --check dist/product.js && node --check dist/data.js && node --check dist/catalog.js && node --check scripts/build-review.mjs && node scripts/validate-catalog.mjs",
+    "export-knowledge": "node scripts/export-knowledge.mjs",
     "review": "node scripts/build-review.mjs"
   }
 }

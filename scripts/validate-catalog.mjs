@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import { propositions, conclusions, initialRules } from '../dist/data.js';
 import { groups, articles, faqs } from '../dist/catalog.js';
+import { readFile } from 'node:fs/promises';
+const pythonSeed = JSON.parse(await readFile(new URL('../knowledge/catalog.json',import.meta.url),'utf8'));
+assert.deepEqual(pythonSeed,{version:1,propositions,conclusions,rules:initialRules,groups,articles,faqs},'Chạy npm run export-knowledge để cập nhật dữ liệu Python.');
 const unique=(rows,label)=>assert.equal(new Set(rows.map(x=>x.id)).size,rows.length,`Trùng mã ${label}`);
 unique([...propositions,...conclusions],'mệnh đề');unique(initialRules,'luật');unique(groups,'nhóm');unique(articles,'bài viết');
 const atoms=new Set([...propositions,...conclusions].map(p=>p.id));

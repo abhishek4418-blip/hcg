@@ -1,0 +1,157 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from suyluan import create_app
+
+
+class ApiTests(unittest.TestCase):
+    def setUp(self):
+        self.directory = tempfile.TemporaryDirectory()
+        self.config = dict(TESTING=True, DATABASE=str(Path(self.directory.name) / "test.sqlite3"), SECRET_KEY="test-only")
+        self.app = create_app(self.config)
+        self.client = self.app.test_client()
+        self.initial = self.client.get("/api/bootstrap").json
+        self.headers = {"X-CSRF-Token": self.initial["csrfToken"]}
+
+    def tearDown(self):
+        self.directory.cleanup()
+
+    def write(self, path, data=None, method="post", **kwargs):
+        return getattr(self.client, method)("/api/" + path, json=data, headers=self.headers, **kwargs)
+
+    def draft(self, **changes):
+        return dict(self.initial["draft"], **changes)
+
+    def test_catalog_and_private_static_paths(self):
+        self.assertEqual(len(self.initial["propositions"]), 95)
+        self.assertEqual(len(self.initial["rules"]), 64)
+        for asset in ("/", "/product.js"):
+            with self.client.get(asset) as response:
+                self.assertEqual(response.status_code, 200)
+        for path in ("/instance/secret.key", "/instance/suyluan.sqlite3", "/../app.py", "/requirements.txt"):
+            self.assertEqual(self.client.get(path).status_code, 404)
+
+    def test_csrf_and_cross_origin(self):
+        self.assertEqual(self.client.post("/api/profile", json={}).status_code, 403)
+        response = self.client.put("/api/profile", json={}, headers=dict(self.headers, Origin="https://example.com"))
+        self.assertEqual(response.status_code, 403)
+
+    def test_real_forward_result_and_snapshot(self):
+        response = self.write("sessions", self.draft(facts={"A": True, "B": True, "C": True, "E": True}))
+        self.assertEqual(response.status_code, 201, response.json)
+        record = response.json
+        self.assertIn("F", record["analysis"]["derived"])
+        self.assertEqual([s["ruleId"] for s in record["analysis"]["trace"]], ["R1", "R2"])
+        self.write("rules/R2", {"active": False}, method="patch")
+        next_result = self.write("analyze", {"facts": record["facts"]}).json
+        self.assertNotIn("F", next_result["derived"])
+        stored = self.client.get("/api/bootstrap").json["sessions"][0]
+        self.assertIn("F", stored["analysis"]["derived"])
+        self.assertEqual(stored["analysis"]["rulesSnapshot"][1]["id"], "R2")
+
+    def test_backward_collects_missing_and_proves(self):
+        data = self.draft(mode="backward", goal="F", facts={"A": True, "B": True, "C": True})
+        result = self.write("analyze", data).json
+        self.assertEqual(result["status"], "unknown")
+        self.assertEqual([q["id"] for q in result["questions"]], ["E"])
+        data["facts"]["E"] = True
+        result = self.write("analyze", data).json
+        self.assertEqual(result["status"], "proven")
+        self.assertEqual(result["proof"]["ruleId"], "R2")
+
+    def test_backward_false_does_not_prove_negation(self):
+        result = self.write("analyze", self.draft(mode="backward", goal="F", facts={"E": False})).json
+        self.assertEqual(result["status"], "not_proven")
+        self.assertNotIn("¬F", result["derived"])
+
+    def test_no_hardcoded_diagnosis(self):
+        result = self.write("analyze", self.draft(facts={"J": True, "K": True}, group="network")).json
+        self.assertIn("M", result["derived"])
+        self.assertNotIn("D", result["derived"])
+        self.assertNotIn("F", result["derived"])
+        self.assertEqual(self.write("analyze", {"facts": {}}).json["derived"], [])
+
+    def test_device_crud_and_archive(self):
+        device = self.write("devices", {"name": "Laptop cá nhân", "type": "laptop", "os": "Windows 11"}).json
+        self.assertIn("id", device)
+        edited = self.write("devices/" + device["id"], dict(device, name="Laptop làm việc"), method="put")
+        self.assertEqual(edited.json["name"], "Laptop làm việc")
+        saved = self.write("sessions", self.draft(deviceId=device["id"], name=edited.json["name"], facts={"A": True})).json
+        self.assertEqual(self.write("sessions/" + saved["id"], {"archived": True}, method="patch").status_code, 200)
+        self.assertTrue(self.client.get("/api/bootstrap").json["sessions"][0]["archived"])
+        self.write("sessions/" + saved["id"], {"archived": False}, method="patch")
+        self.assertEqual(self.write("devices/" + device["id"], method="delete").status_code, 200)
+        self.assertEqual(len(self.client.get("/api/bootstrap").json["sessions"]), 1)
+
+    def test_rules_crud_signed_literals_and_unknown(self):
+        new = dict(name="Kiểm tra âm lượng khi đã loại trừ tắt tiếng", conditions=["AU1", "¬AU2"], conclusion="Q_AU1", group="audio")
+        created = self.write("rules", new)
+        self.assertEqual(created.status_code, 201, created.json)
+        rule_id = created.json["id"]
+        self.assertEqual(self.write("rules", new).status_code, 400)
+        result = self.write("analyze", {"facts": {"AU1": True, "AU2": False}}).json
+        self.assertIn("Q_AU1", result["derived"])
+        result = self.write("analyze", {"facts": {"AU1": True, "AU2": None}}).json
+        self.assertNotIn("Q_AU1", result["derived"])
+        self.assertEqual(self.write("rules/" + rule_id, method="delete").status_code, 200)
+        self.assertNotIn(rule_id, [r["id"] for r in self.client.get("/api/bootstrap").json["rules"]])
+
+    def test_persistence_after_app_restart(self):
+        self.write("profile", {"name": "Lan", "role": "Sinh viên"}, method="put")
+        self.write("draft", self.draft(step=3, facts={"A": False}), method="put")
+        self.write("rules/R1", method="delete")
+        cookie = self.client.get_cookie("suyluan_session")
+        other = create_app(self.config).test_client()
+        other.set_cookie("suyluan_session", cookie.value)
+        state = other.get("/api/bootstrap").json
+        self.assertEqual(state["profile"]["name"], "Lan")
+        self.assertIs(state["draft"]["facts"]["A"], False)
+        self.assertNotIn("R1", [r["id"] for r in state["rules"]])
+
+    def test_workspaces_are_isolated(self):
+        device = self.write("devices", {"name": "Riêng tư", "type": "laptop", "os": "Linux"}).json
+        second = self.app.test_client()
+        state = second.get("/api/bootstrap").json
+        self.assertEqual(state["devices"], [])
+        response = second.delete("/api/devices/" + device["id"], headers={"X-CSRF-Token": state["csrfToken"]})
+        self.assertEqual(response.status_code, 404)
+        self.assertEqual(len(self.client.get("/api/bootstrap").json["devices"]), 1)
+
+    def test_strict_input_validation(self):
+        bad = [{"facts": {"A": 1}}, {"facts": {"A": "true"}}, {"facts": {"D": True}},
+               {"facts": {"UNKNOWN": True}}, {"mode": "other"}, {"mode": "backward", "goal": []}]
+        for data in bad:
+            with self.subTest(data=data):
+                self.assertEqual(self.write("analyze", data).status_code, 400)
+        for changes in ({"group": []}, {"goal": []}, {"step": True}, {"step": 8}):
+            self.assertEqual(self.write("draft", self.draft(**changes), method="put").status_code, 400)
+        self.assertEqual(self.write("analyze", {"type": "desktop", "facts": {"BA1": True}}).status_code, 400)
+        bad_rule = dict(name="Không hợp lệ", conditions=["¬¬A"], conclusion="D", group="display")
+        self.assertEqual(self.write("rules", bad_rule).status_code, 400)
+
+    def test_import_is_atomic_and_never_trusts_analysis(self):
+        exported = self.client.get("/api/export").json
+        exported["devices"] = [{"id": "safe-device", "name": "Nhập thử", "os": "Linux", "type": "laptop"}]
+        exported["sessions"] = [{"id": "old-session", "date": "2026-12-08T00:00:00Z", "group": "display", "type": "laptop", "facts": {"BAD": True}}]
+        self.assertEqual(self.write("import", exported).status_code, 400)
+        self.assertEqual(self.client.get("/api/bootstrap").json["devices"], [])
+        exported["sessions"][0].update(facts={"A": True}, analysis={"derived": ["F"]})
+        response = self.write("import", exported)
+        self.assertEqual(response.status_code, 200, response.json)
+        self.assertIsNone(response.json["sessions"][0]["analysis"])
+        self.assertEqual(len(response.json["devices"]), 1)
+        self.assertEqual(len(self.write("import", exported).json["sessions"]), 1)
+        self.assertEqual(self.write("import", {"draft": []}).status_code, 400)
+        cleared = self.write("import", {"rules": [], "replaceRules": True})
+        self.assertEqual(cleared.json["rules"], [])
+
+    def test_disabled_rules_and_cycle_do_not_hang_api(self):
+        for conditions, conclusion in ((["F"], "D"), (["D"], "F")):
+            self.assertEqual(self.write("rules", dict(name="Luật vòng lặp", conditions=conditions, conclusion=conclusion, group="display")).status_code, 201)
+        result = self.write("analyze", self.draft(mode="backward", goal="F", facts={})).json
+        self.assertEqual(result["status"], "unknown")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -15,4 +15,4 @@ const bundled = html.replace('href="./favicon.svg"', `href="${faviconUrl}"`)
   .replace('<script type="module" src="./product.js"></script>', () => `<script type="module">${script.replaceAll('</script', '<\\/script')}</script>`);
 await writeFile(new URL('review.html', root), bundled, 'utf8');
 await writeFile(new URL('SuyLuan.html', root), bundled, 'utf8');
-console.log('Đã tạo SuyLuan.html và cập nhật review.html. Có thể mở trực tiếp bằng trình duyệt.');
+console.log('Đã cập nhật SuyLuan.html và review.html. Chạy python app.py để dùng đầy đủ ứng dụng.');

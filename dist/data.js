@@ -1,4 +1,4 @@
-// Tri thức quan sát và các giả thuyết cần kiểm tra. Chưa kết nối bộ suy diễn.
+// Tri thức quan sát và các giả thuyết; đồng bộ sang Python qua knowledge/catalog.json.
 export const propositions = [
   { id: 'A', title: 'Máy có nguồn điện', description: 'Đèn nguồn sáng hoặc có dấu hiệu nhận điện.', group: 'power', icon: 'power' },
   { id: 'B', title: 'Màn hình không hiển thị', description: 'Không thấy hình ảnh trên màn hình đang dùng sau khi bật máy.', group: 'display', icon: 'monitor' },
